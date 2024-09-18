@@ -11,6 +11,5 @@ terminate successfully |
 | Steps | Interactions between actors and system that are
 necessary to achieve goal |
 | Variantions (Optional) | Any variations in the steps of a use case |
-| Non-Functional (Optional) | List of non-functional requirements that the use
-case must meet. |
+| Non-Functional (Optional) | List of non-functional requirements that the use case must meet.|
 | Issues | List of issues that remain to be resolved |
