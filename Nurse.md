@@ -1,6 +1,7 @@
 Screening Patient 
 
 | Item | Description|
+| ----------- | ----------- |
 | Use Case | UC-3 Screening Patient |
 | Description | Goal to be achieved by use case and
 sources for requirement |
