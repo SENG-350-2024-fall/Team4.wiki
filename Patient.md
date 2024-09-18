@@ -8,7 +8,8 @@
 | Description               | Patients must sign-up with the system before accessing its features  |
 | Actors                    | Patient |
 | Assumptions               | Patient has not used the service before |
-| Steps                     | Interactions between actors and system that are necessary to achieve goal |
+| Steps                     | h
+h |
 | Variations     (optional) | Any variations in the steps of a use case |
 | Non-Functional (optional) | List of non-functional requirements that the use case must meet |
 | Issues                    | List of issues that remain to be resolved |
