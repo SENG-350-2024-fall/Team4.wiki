@@ -4,10 +4,10 @@
 # Use Case Descriptions
 | Item                      | Description |
 |---------------------------|-------------|
-| Use Case                  | 1.Sign_Up <br> **history** created 18/09/2024 |
-| Description               | Goal to be achieved by use case and sources for requirement |
-| Actors                    | List of actors involved in use case |
-| Assumptions               | Conditions that must be true for use case to terminate successfully |
+| Use Case                  | 1.Sign_Up <br> **history** created 18/09/2024 Jett Lam|
+| Description               | Patients must sign-up with the system before accessing its features  |
+| Actors                    | Patient |
+| Assumptions               | Patient has not used the service before |
 | Steps                     | Interactions between actors and system that are necessary to achieve goal |
 | Variations     (optional) | Any variations in the steps of a use case |
 | Non-Functional (optional) | List of non-functional requirements that the use case must meet |
