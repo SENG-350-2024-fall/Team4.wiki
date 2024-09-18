@@ -4,5 +4,5 @@ The Medical Information System To Enhance Resources for Emergency Departments â€
 # Actors
 * [Patient](https://github.com/SENG-350-2024-fall/Team4/wiki/Patient)
 * Doctor
-* Nurse
+* [Nurse](https://github.com/SENG-350-2024-fall/Team4/wiki/Nurse)
 * [System Admin](https://github.com/SENG-350-2024-fall/Team4/wiki/System-Admin)
