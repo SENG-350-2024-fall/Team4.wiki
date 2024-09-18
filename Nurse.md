@@ -1,6 +1,6 @@
-Nurse Contact with patient Use Case
+Screening Patient 
 
-| Use Case | UC-3 Nurse Contact with Patient |
+| Use Case | UC-3 Screening Patient |
 | ----------- | ----------- |
 | Created By: | Osalira, Benjamin |
 | Date Created: | 18/09/24 |
