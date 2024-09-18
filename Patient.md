@@ -4,11 +4,55 @@
 # Use Case Descriptions
 | Item                      | Description |
 |---------------------------|-------------|
-| Use Case                  | 1.1.Sign_Up <br> **history** created 18/09/2024 Jett Lam|
-| Description               | Patients must sign-up with the system before accessing its features  |
+| Use Case                  | 1.1.Sign_Up <br> **history** created 18/09/2024 Jett Lam |
+| Description               | Patients must sign-up with the system before accessing its features |
 | Actors                    | Patient |
 | Assumptions               | Patient has not used the service before |
 | Steps                     | 1. Patient accesses the service and is met with a login screen <br> 2. Patient chooses the "Sign-up" option <br> 3. Patient creates account: <br> &nbsp;&nbsp;&nbsp;3.1. Patient chooses a unqiue username <br> &nbsp;&nbsp;&nbsp;3.2. Patient enters their full name <br> &nbsp;&nbsp;&nbsp;3.3. Patient chooses a password |
+| Variations     (optional) | N/A |
+| Non-Functional (optional) | N/A |
+| Issues                    | N/A |
+
+| Item                      | Description |
+|---------------------------|-------------|
+| Use Case                  | 1.2.Virtual_Triage <br> **history** created 18/09/2024 Jett Lam |
+| Description               |  |
+| Actors                    |  |
+| Assumptions               |  |
+| Steps                     |  |
+| Variations     (optional) | N/A |
+| Non-Functional (optional) | N/A |
+| Issues                    | N/A |
+
+| Item                      | Description |
+|---------------------------|-------------|
+| Use Case                  | 1.3.Visit_ED <br> **history** created 18/09/2024 Jett Lam |
+| Description               |  |
+| Actors                    |  |
+| Assumptions               |  |
+| Steps                     |  |
+| Variations     (optional) | N/A |
+| Non-Functional (optional) | N/A |
+| Issues                    | N/A |
+
+| Item                      | Description |
+|---------------------------|-------------|
+| Use Case                  | 1.4.Other_Action <br> **history** created 18/09/2024 Jett Lam |
+| Description               |  |
+| Actors                    |  |
+| Assumptions               |  |
+| Steps                     |  |
+| Variations     (optional) | N/A |
+| Non-Functional (optional) | N/A |
+| Issues                    | N/A |
+
+| Item                      | Description |
+|---------------------------|-------------|
+| Use Case                  | 1.5.Notify_Appointment <br> **history** created 18/09/2024 Jett Lam |
+| Description               |  |
+| Actors                    |  |
+| Assumptions               |  |
+| Steps                     |  |
 | Variations     (optional) | N/A |
 | Non-Functional (optional) | N/A |
 | Issues                    | N/A |
