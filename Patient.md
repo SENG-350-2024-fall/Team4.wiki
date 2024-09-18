@@ -4,7 +4,7 @@
 # Use Case Descriptions
 | Item                      | Description |
 |---------------------------|-------------|
-| Use Case                  | 1.Sign_Up <br> **history** created 18/09/2024 Jett Lam|
+| Use Case                  | 1.1.Sign_Up <br> **history** created 18/09/2024 Jett Lam|
 | Description               | Patients must sign-up with the system before accessing its features  |
 | Actors                    | Patient |
 | Assumptions               | Patient has not used the service before |
