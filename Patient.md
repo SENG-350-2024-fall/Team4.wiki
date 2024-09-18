@@ -8,7 +8,7 @@
 | Description               | Patients must sign-up with the system before accessing its features  |
 | Actors                    | Patient |
 | Assumptions               | Patient has not used the service before |
-| Steps                     | 1. Patient accesses the service and is met with a login screen <br> 2. Patient chooses the "Sign-up" option <br> 3. Patient creates account: <br> &nbsp;&nbsp;3.1. Patient chooses a unqiue username <br> &nbsp;&nbsp;3.2. Patient enters their full name <br> &nbsp;&nbsp;3.3. Patient chooses a password |
+| Steps                     | 1. Patient accesses the service and is met with a login screen <br> 2. Patient chooses the "Sign-up" option <br> 3. Patient creates account: <br> &nbsp;&nbsp;&nbsp;3.1. Patient chooses a unqiue username <br> &nbsp;&nbsp;&nbsp;3.2. Patient enters their full name <br> &nbsp;&nbsp;&nbsp;3.3. Patient chooses a password |
 | Variations     (optional) | Any variations in the steps of a use case |
 | Non-Functional (optional) | List of non-functional requirements that the use case must meet |
 | Issues                    | List of issues that remain to be resolved |
