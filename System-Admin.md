@@ -1,20 +1,66 @@
 TODO: add UML diagram
 
-Planned use cases (TODO: make tables for each):
-1. Add new healthcare facility
-2. Manage existing facilities (modify operating hours, remove facility, etc)
-3. Add healthcare staff
-4. Manage existing staff (move locations, edit contact info, mark as retired, etc)
-5. Manage global banner (e.g. notifying users on homepage of any current issues impacting the functionality of Mister Ed)
 
-Template use case:
+# Use cases:
 | Item                      | Description |
 |---------------------------|-------------|
-| Use Case                  | Use case identifier and reference number and modification history |
-| Description               | Goal to be achieved by use case and sources for requirement |
-| Actors                    | List of actors involved in use case |
-| Assumptions               | Conditions that must be true for use case to terminate successfully |
-| Steps                     | Interactions between actors and system that are necessary to achieve goal |
-| Variations     (optional) | Any variations in the steps of a use case |
-| Non-Functional (optional) | List of non-functional requirements that the use case must meet |
-| Issues                    | List of issues that remain to be resolved |
+| Use Case                  | 4.1.Add_Facility - created 25/09/2024 Marcus Grainger |
+| Description               | Add new healthcare facility to site database |
+| Actors                    | System Admin |
+| Assumptions               | Facility is not already stored in database |
+| Steps                     | **TODO**: Interactions between actors and system that are necessary to achieve goal |
+| Variations     (optional) | **TODO**: Any variations in the steps of a use case |
+| Non-Functional (optional) | **TODO**: List of non-functional requirements that the use case must meet |
+| Issues                    | **TODO**: List of issues that remain to be resolved |
+
+
+
+| Item                      | Description |
+|---------------------------|-------------|
+| Use Case                  | 4.2.Manage_Facility - created 25/09/2024 Marcus Grainger |
+| Description               | Modify information for existing facility |
+| Actors                    | System Admin |
+| Assumptions               | None |
+| Steps                     | **TODO**: Interactions between actors and system that are necessary to achieve goal |
+| Variations     (optional) | **TODO**: Any variations in the steps of a use case |
+| Non-Functional (optional) | **TODO**: List of non-functional requirements that the use case must meet |
+| Issues                    | **TODO**: List of issues that remain to be resolved |
+
+
+
+| Item                      | Description |
+|---------------------------|-------------|
+| Use Case                  | 4.3.Add_Staff - created 25/09/2024 Marcus Grainger |
+| Description               | Add user with healthcare staff role |
+| Actors                    | System Admin, healthcare staff member |
+| Assumptions               | Healthcare staff member is not already stored in database |
+| Steps                     | **TODO**: Interactions between actors and system that are necessary to achieve goal |
+| Variations     (optional) | **TODO**: Any variations in the steps of a use case |
+| Non-Functional (optional) | **TODO**: List of non-functional requirements that the use case must meet |
+| Issues                    | **TODO**: List of issues that remain to be resolved |
+
+
+
+| Item                      | Description |
+|---------------------------|-------------|
+| Use Case                  | 4.4.Manage_Staff - created 25/09/2024 Marcus Grainger |
+| Description               | Modify user information for existing healthcare staff |
+| Actors                    | System Admin, healthcare staff member |
+| Assumptions               | None |
+| Steps                     | **TODO**: Interactions between actors and system that are necessary to achieve goal |
+| Variations     (optional) | **TODO**: Any variations in the steps of a use case |
+| Non-Functional (optional) | **TODO**: List of non-functional requirements that the use case must meet |
+| Issues                    | **TODO**: List of issues that remain to be resolved |
+
+
+
+| Item                      | Description |
+|---------------------------|-------------|
+| Use Case                  | 4.5.Manage_Banner - created 25/09/2024 Marcus Grainger |
+| Description               | Modify global banner for Mister Ed |
+| Actors                    | System Admin |
+| Assumptions               | None |
+| Steps                     | **TODO**: Interactions between actors and system that are necessary to achieve goal |
+| Variations     (optional) | **TODO**: Any variations in the steps of a use case |
+| Non-Functional (optional) | **TODO**: List of non-functional requirements that the use case must meet |
+| Issues                    | **TODO**: List of issues that remain to be resolved |
