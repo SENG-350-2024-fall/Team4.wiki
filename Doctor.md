@@ -11,7 +11,7 @@
 | Description               | Doctor can refer patient to primary care physician or any other specialists |
 | Actors                    | Doctor |
 | Assumptions               | The contact information for other offices has already been added into the system |
-| Steps                     | 1. Sign in to the application <br> 2. Click on patient being virtual triaged  <br> 3. Send file to an other office <br> 4. Notify patient of the referral |
+| Steps                     | 1. Sign in to the application <br> 2. Click on patient being virtually triaged  <br> 3. Send file to an other office <br> 4. Notify patient of the referral |
 | Variations     (optional) | N/A |
 | Non-Functional (optional) | N/A |
 | Issues                    | N/A |
