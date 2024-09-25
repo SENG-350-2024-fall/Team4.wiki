@@ -60,7 +60,7 @@ TODO: add UML diagram
 | Description               | Modify global banner for Mister Ed |
 | Actors                    | System Admin |
 | Assumptions               | None |
-| Steps                     | **TODO**: Interactions between actors and system that are necessary to achieve goal |
+| Steps                     | 1. Admin logs in to Mister Ed <br> 2. Admin selects "Edit Site Banner" <br> 3. Admin enters a banner message to display to all Mister Ed users <br> 4. Admin confirms information <br> 5. Banner is updated in Mister Ed layout seen by users upon accessing the server |
 | Variations     (optional) | **TODO**: Any variations in the steps of a use case |
 | Non-Functional (optional) | **TODO**: List of non-functional requirements that the use case must meet |
 | Issues                    | N/A |
