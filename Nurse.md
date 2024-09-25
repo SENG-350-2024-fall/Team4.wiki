@@ -1,6 +1,7 @@
 NURSE USE CASES
 
-![UC-3 1 drawio](https://github.com/user-attachments/assets/decc74e6-2195-4345-a2a1-2401deb0e505)
+![image]
+(https://www.plantuml.com/plantuml/png/LOozJWCn381tFuLrUmVwqn4L0GCBwW0FO2NEOIcNIB7J1V7kND2XfDjdV_vyKQDYTOaGEHXQnYBpbw6Nmiua9o1dkU3qNeloXAGO73H7QOwCqvLCE1b-5A5vFVW6nAhiI5VvUgDOsvU_yFFvFCgtP5nkd0P_6lqrql_-UDVvrWHnr4hC0Jsh5FQOgxcyy1OTnkX5Q4vPHJUv7-MJAkl2oJRv000_41pkTezjxBZlUEXux7ZgU8OB9r-N-0i0)
 
 Screening Patient 
 
