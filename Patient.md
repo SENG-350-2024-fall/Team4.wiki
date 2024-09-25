@@ -36,7 +36,7 @@
 | Description               | Mister Ed recommends a course of action other than visiting the ED |
 | Actors                    | Patient |
 | Assumptions               | Patient has already undergone virtual triage and received recommendation |
-| Steps                     | 1. Mister Ed tells patient what they should do instead of visiting the ED: <br> &nbsp;&nbsp;&nbsp;&nbsp;1.1. Visit walk-in clinic <br> &nbsp;&nbsp;&nbsp;&nbsp;1.2. See family doctor <br> &nbsp;&nbsp;&nbsp;&nbsp;1.3. Other... |
+| Steps                     | 1. Mister Ed tells patient what they should do instead of visiting the ED: <br> &nbsp;&nbsp;&nbsp;&nbsp;1.1. Visit walk-in clinic <br> &nbsp;&nbsp;&nbsp;&nbsp;1.2. See family doctor <br> &nbsp;&nbsp;&nbsp;&nbsp;1.3. Treat with OTC medication <br> &nbsp;&nbsp;&nbsp;&nbsp;1.4. etc. |
 | Variations     (optional) | N/A |
 | Non-Functional (optional) | N/A |
 | Issues                    | N/A |
