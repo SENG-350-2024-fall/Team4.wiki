@@ -33,10 +33,10 @@
 | Item                      | Description |
 |---------------------------|-------------|
 | Use Case                  | 1.3.Other_Action <br> **history** created 18/09/2024 Jett Lam, modified 25/09/2024 |
-| Description               |  |
-| Actors                    |  |
-| Assumptions               |  |
-| Steps                     |  |
+| Description               | Mister Ed recommends a course of action other than visiting the ED |
+| Actors                    | Patient |
+| Assumptions               | Patient has already undergone virtual triage and received recommendation |
+| Steps                     | 1. Mister Ed tells patient what they should do instead of visiting the ED: <br> &nbsp;&nbsp;&nbsp;&nbsp;1.1. Visit walk-in clinic <br> &nbsp;&nbsp;&nbsp;&nbsp;1.2. See family doctor <br> &nbsp;&nbsp;&nbsp;&nbsp;1.3. Other... |
 | Variations     (optional) | N/A |
 | Non-Functional (optional) | N/A |
 | Issues                    | N/A |
@@ -50,7 +50,7 @@
 | Actors                    | Patient |
 | Assumptions               | Patient has already undergone virtual triage and received recommendation to visit ED |
 | Steps                     | 1. Mister Ed informs patient about location of nearest ED and expected wait time <br> 2. Patient leaves immediately for the provided ED |
-| Variations     (optional) | **#2** Patient may also choose to book their appointment virtually and receive a notification when they can visit |
+| Variations     (optional) | **#2** Patient may also choose to book an appointment and receive a notification when they can visit |
 | Non-Functional (optional) | N/A |
 | Issues                    | N/A |
 
