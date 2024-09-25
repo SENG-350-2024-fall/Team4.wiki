@@ -7,11 +7,11 @@
 
 | Item                      | Description |
 |---------------------------|-------------|
-| Use Case                  | 1.1.Send patient information to other departments 
-| Description               | Doctor can refer patient to primary care physician or other specialists |
+| Use Case                  | 1.1. Send patient information to other departments 
+| Description               | Doctor can refer patient to primary care physician or any other specialists |
 | Actors                    | Doctor |
-| Assumptions               | Doctor is already signed into the application |
-| Steps                     |  |
+| Assumptions               | The contact information for other offices has already been added into the system |
+| Steps                     | 1. Sign in to the application <br> 2. Click on patient being virtual triaged  <br> 3. Send file to an other office <br> 4. Notify patient of the referral |
 | Variations     (optional) | N/A |
 | Non-Functional (optional) | N/A |
 | Issues                    | N/A |
@@ -20,7 +20,7 @@
 
 | Item                      | Description |
 |---------------------------|-------------|
-| Use Case                  | 1.2.Request the patient for in-person follow up |
+| Use Case                  | 1.2. Request the patient for in-person follow up |
 | Description               |  |
 | Actors                    | Doctor |
 | Assumptions               |  |
@@ -33,7 +33,7 @@
 
 | Item                      | Description |
 |---------------------------|-------------|
-| Use Case                  | 1.3.Monitor ED load |
+| Use Case                  | 1.3. Monitor ED load |
 | Description               |  |
 | Actors                    | Doctor |
 | Assumptions               |  |
@@ -46,7 +46,7 @@
 
 | Item                      | Description |
 |---------------------------|-------------|
-| Use Case                  | 1.4.Access patient medical history |
+| Use Case                  | 1.4. Access patient medical history |
 | Description               |  |
 | Actors                    | Doctor |
 | Assumptions               |  |
@@ -59,7 +59,7 @@
 
 | Item                      | Description |
 |---------------------------|-------------|
-| Use Case                  | 1.5.Adjust triage prioritization |
+| Use Case                  | 1.5. Adjust triage prioritization |
 | Description               |  |
 | Actors                    | Doctor |
 | Assumptions               |  |
@@ -72,7 +72,7 @@
 
 | Item                      | Description |
 |---------------------------|-------------|
-| Use Case                  | 1.6.Review virtual triage results |
+| Use Case                  | 1.6. Review virtual triage results |
 | Description               |  |
 | Actors                    | Doctor |
 | Assumptions               |  |
