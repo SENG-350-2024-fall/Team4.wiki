@@ -62,7 +62,7 @@
 | Description               | Patient books appointment with ED instead of waiting in-person |
 | Actors                    | Patient |
 | Assumptions               | Patient received recommendation to visit ED from Mister Ed |
-| Steps                     | 1. Patient |
+| Steps                     | 1. Patient selects the "Book Appointment" feature <br> 2. Patient uses map to select which ED they want to visit <br> 3. Mister Ed books the patient with the ED's system |
 | Variations     (optional) | N/A |
 | Non-Functional (optional) | N/A |
 | Issues                    | N/A |
