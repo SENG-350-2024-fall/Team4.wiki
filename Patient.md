@@ -71,11 +71,11 @@
 
 | Item                      | Description |
 |---------------------------|-------------|
-| Use Case                  | 1.6.Notify_Appointment_Ready <br> **history** created 18/09/2024 Jett Lam |
-| Description               |  |
-| Actors                    |  |
-| Assumptions               |  |
-| Steps                     |  |
-| Variations     (optional) | N/A |
+| Use Case                  | 1.6.Notify_Appointment_Ready <br> **history** created 18/09/2024 Jett Lam, modified 25/09/2024 |
+| Description               | Patient is notified that their appointment at the ED is ready |
+| Actors                    | Patient |
+| Assumptions               | Patient has already booked an appointment at the ED through Mister Ed |
+| Steps                     | 1. Mister Ed displays a pop-up notification to the patient that their appointment is ready <br> 2. Patient confirms the appointment <br> 3. Mister Ed informs the ED that the patient is on their way |
+| Variations     (optional) | **#1** Mister Ed may also notify the patient via email or phone number, depending on the patients app settings |
 | Non-Functional (optional) | N/A |
 | Issues                    | N/A |
