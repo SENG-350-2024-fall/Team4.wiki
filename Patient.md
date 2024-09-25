@@ -32,20 +32,7 @@
 
 | Item                      | Description |
 |---------------------------|-------------|
-| Use Case                  | 1.3.Visit_ED <br> **history** created 18/09/2024 Jett Lam, modified 25/09/2024 |
-| Description               | Mister Ed recommends patient visit the ED to undergo treatment |
-| Actors                    | Patient |
-| Assumptions               | Patient has already undergone virtual triage and received recommendation to visit ED |
-| Steps                     | 1. Mister Ed informs patient about location of nearest ED and expected wait time <br> 2. Patient leaves immediately for the provided ED |
-| Variations     (optional) | **#2** Patient may also choose to book their appointment virtually and receive a notification when they can visit |
-| Non-Functional (optional) | N/A |
-| Issues                    | N/A |
-
-<br><br>
-
-| Item                      | Description |
-|---------------------------|-------------|
-| Use Case                  | 1.4.Other_Action <br> **history** created 18/09/2024 Jett Lam, modified 25/09/2024 |
+| Use Case                  | 1.3.Other_Action <br> **history** created 18/09/2024 Jett Lam, modified 25/09/2024 |
 | Description               |  |
 | Actors                    |  |
 | Assumptions               |  |
@@ -58,7 +45,33 @@
 
 | Item                      | Description |
 |---------------------------|-------------|
-| Use Case                  | 1.5.Notify_Appointment <br> **history** created 18/09/2024 Jett Lam |
+| Use Case                  | 1.4.Visit_ED <br> **history** created 18/09/2024 Jett Lam, modified 25/09/2024 |
+| Description               | Mister Ed recommends patient visit the ED to undergo treatment |
+| Actors                    | Patient |
+| Assumptions               | Patient has already undergone virtual triage and received recommendation to visit ED |
+| Steps                     | 1. Mister Ed informs patient about location of nearest ED and expected wait time <br> 2. Patient leaves immediately for the provided ED |
+| Variations     (optional) | **#2** Patient may also choose to book their appointment virtually and receive a notification when they can visit |
+| Non-Functional (optional) | N/A |
+| Issues                    | N/A |
+
+<br><br>
+
+| Item                      | Description |
+|---------------------------|-------------|
+| Use Case                  | 1.5.Book_Appointment <br> **history** created 25/09/2024 Jett Lam |
+| Description               |  |
+| Actors                    |  |
+| Assumptions               |  |
+| Steps                     |  |
+| Variations     (optional) | N/A |
+| Non-Functional (optional) | N/A |
+| Issues                    | N/A |
+
+<br>
+
+| Item                      | Description |
+|---------------------------|-------------|
+| Use Case                  | 1.6.Notify_Appointment_Ready <br> **history** created 18/09/2024 Jett Lam |
 | Description               |  |
 | Actors                    |  |
 | Assumptions               |  |
