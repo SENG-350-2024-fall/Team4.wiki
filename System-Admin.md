@@ -10,7 +10,7 @@ TODO: add UML diagram
 | Assumptions               | Facility is not already stored in database |
 | Steps                     | 1. Admin logs in to Mister Ed <br> 2. Admin selects "Add Facility" <br> 3. Admin enters facility location and contact information <br> 4. Admin confirms information <br> 5. Facility is added to Mister Ed internal database |
 | Variations     (optional) | **TODO**: Any variations in the steps of a use case |
-| Non-Functional (optional) | **TODO**: List of non-functional requirements that the use case must meet |
+| Non-Functional (optional) | 1. Only administrators may perform the above actions |
 | Issues                    | N/A |
 
 
@@ -23,7 +23,7 @@ TODO: add UML diagram
 | Assumptions               | None |
 | Steps                     | 1. Admin logs in to Mister Ed <br> 2. Admin selects "Modify facility details" <br> 3. Admin selects the appropriate facility <br> 4. Admin enters updated data for the facility <br> 5. Admin confirms information <br> 6. Facility information is updated in Mister Ed internal database |
 | Variations     (optional) | **TODO**: Any variations in the steps of a use case |
-| Non-Functional (optional) | **TODO**: List of non-functional requirements that the use case must meet |
+| Non-Functional (optional) | 1. Only administrators may perform the above actions |
 | Issues                    | N/A |
 
 
@@ -36,7 +36,7 @@ TODO: add UML diagram
 | Assumptions               | Healthcare staff member is not already stored in database |
 | Steps                     | 1. Healthcare staff sends admin workplace and contact information via external channels <br> 2. Admin logs in to Mister Ed <br> 3. Admin selects "Add Healthcare Staff" <br> 4. Admin enters staff workplace location and contact information <br> 5. Admin confirms information <br> 6. Staff member is added to Mister Ed internal database <br> 7. Healthcare staff is notified of account creation |
 | Variations     (optional) | **TODO**: Any variations in the steps of a use case |
-| Non-Functional (optional) | **TODO**: List of non-functional requirements that the use case must meet |
+| Non-Functional (optional) | 1. Only administrators may perform the above actions |
 | Issues                    | N/A |
 
 
@@ -49,7 +49,7 @@ TODO: add UML diagram
 | Assumptions               | None |
 | Steps                     | 1. Healthcare staff sends admin updated data regarding workplace, contact information, or retirement status <br> 2. Admin logs in to Mister Ed <br> 3. Admin selects "Edit Healthcare Staff Data" <br> 4. Admin selects the appropriate user account <br> 5. Admin enters updated information <br> 6. Admin confirms information <br> 7. Staff member information is updated within database <br> 8. Account owner is notified of updated information |
 | Variations     (optional) | **TODO**: Any variations in the steps of a use case |
-| Non-Functional (optional) | **TODO**: List of non-functional requirements that the use case must meet |
+| Non-Functional (optional) | 1. Only administrators may perform the above actions |
 | Issues                    | N/A |
 
 
@@ -63,4 +63,4 @@ TODO: add UML diagram
 | Steps                     | 1. Admin logs in to Mister Ed <br> 2. Admin selects "Edit Site Banner" <br> 3. Admin enters a banner message to display to all Mister Ed users <br> 4. Admin confirms information <br> 5. Banner is updated in Mister Ed layout seen by users upon accessing the server |
 | Variations     (optional) | **TODO**: Any variations in the steps of a use case |
 | Non-Functional (optional) | **TODO**: List of non-functional requirements that the use case must meet |
-| Issues                    | N/A |
+| Issues                    | 1. Only administrators may perform the above actions <br> 2. Action must be reliable even when other Mister Ed services are inaccessible or under considerable strain |
