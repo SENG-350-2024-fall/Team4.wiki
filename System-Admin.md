@@ -21,7 +21,7 @@ TODO: add UML diagram
 | Description               | Modify information for existing facility |
 | Actors                    | System Admin |
 | Assumptions               | None |
-| Steps                     | **TODO**: Interactions between actors and system that are necessary to achieve goal |
+| Steps                     | 1. Admin logs in to Mister Ed <br> 2. Admin selects "Modify facility details" <br> 3. Admin selects the appropriate facility <br> 4. Admin enters updated data for the facility <br> 5. Admin confirms information <br> 6. Facility information is updated in Mister Ed internal database |
 | Variations     (optional) | **TODO**: Any variations in the steps of a use case |
 | Non-Functional (optional) | **TODO**: List of non-functional requirements that the use case must meet |
 | Issues                    | N/A |
