@@ -15,7 +15,7 @@
 | Non-Functional (optional) | N/A |
 | Issues                    | N/A |
 
-<br><br>
+<br>
 
 | Item                      | Description |
 |---------------------------|-------------|
@@ -28,7 +28,7 @@
 | Non-Functional (optional) | N/A |
 | Issues                    | N/A |
 
-<br><br>
+<br>
 
 | Item                      | Description |
 |---------------------------|-------------|
@@ -41,7 +41,7 @@
 | Non-Functional (optional) | N/A |
 | Issues                    | N/A |
 
-<br><br>
+<br>
 
 | Item                      | Description |
 |---------------------------|-------------|
@@ -54,7 +54,7 @@
 | Non-Functional (optional) | N/A |
 | Issues                    | N/A |
 
-<br><br>
+<br>
 
 | Item                      | Description |
 |---------------------------|-------------|
