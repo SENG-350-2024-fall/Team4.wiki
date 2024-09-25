@@ -1,3 +1,7 @@
+NURSE USE CASES
+
+![UC-3 1 drawio](https://github.com/user-attachments/assets/decc74e6-2195-4345-a2a1-2401deb0e505)
+
 Screening Patient 
 
 | Item | Description|
