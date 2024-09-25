@@ -1,5 +1,26 @@
 TODO: add UML diagram
 
+Base diagram I'll build off (WIP - copy/paste into PlantUML to work on it further):
+@startuml
+left to right direction
+actor "System Admin" as A
+package "Mister Ed" {
+  usecase "Log In" as UC0
+  usecase "Add Facility" as UC1
+  usecase "Modify Facility" as UC2
+  usecase "Add Healthcare Staff" as UC3
+  usecase "Modify Healthcare Staff" as UC4
+  usecase "Edit Site Banner" as UC5
+}
+A -> UC0
+A --> UC1
+A ---> UC2
+A ----> UC3
+A -----> UC4
+A ------> UC5
+@enduml
+
+
 
 # Use cases:
 | Item                      | Description |
