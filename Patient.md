@@ -1,6 +1,6 @@
 # Use Case Diagram
 ![image](https://www.plantuml.com/plantuml/png/RT31IiGm40RWUvvYs9CU8hXjBoAoe7jKoie-m93CTWVRf2HJSH7VtMcjvk8XC4o-FpDabmMJJ4DlUZe9I8J4tLd0So8d78D19p51Yy8K1313QqPqRzWHR9uv2oNOFstWqqoP76Q2grVkWft6wnaV7s_BnJ5uIbs4TzQHs8CarcTMjotkG2uE0mMlChF0_h2QwZyJvKm9SDbsTNLnBr7uT04SnyX1D22G2FrbbOtvCYrO-x1i-bjjZHwucSiAxe0-H0VbqgnBKpFtrixmhweLLZ-mKSZ1zPEd8XkpqwJ--JS0)
-
+<br><br>
 # Use Case Descriptions
 | Item                      | Description |
 |---------------------------|-------------|
@@ -12,7 +12,7 @@
 | Variations     (optional) | N/A |
 | Non-Functional (optional) | N/A |
 | Issues                    | N/A |
-
+<br><br>
 | Item                      | Description |
 |---------------------------|-------------|
 | Use Case                  | 1.2.Undergo_Virtual_Triage <br> **history** created 18/09/2024 Jett Lam, modified 25/09/2024 |
@@ -23,7 +23,7 @@
 | Variations     (optional) | N/A |
 | Non-Functional (optional) | N/A |
 | Issues                    | N/A |
-
+<br><br>
 | Item                      | Description |
 |---------------------------|-------------|
 | Use Case                  | 1.3.Visit_ED <br> **history** created 18/09/2024 Jett Lam |
@@ -34,7 +34,7 @@
 | Variations     (optional) | N/A |
 | Non-Functional (optional) | N/A |
 | Issues                    | N/A |
-
+<br><br>
 | Item                      | Description |
 |---------------------------|-------------|
 | Use Case                  | 1.4.Other_Action <br> **history** created 18/09/2024 Jett Lam |
@@ -45,7 +45,7 @@
 | Variations     (optional) | N/A |
 | Non-Functional (optional) | N/A |
 | Issues                    | N/A |
-
+<br><br>
 | Item                      | Description |
 |---------------------------|-------------|
 | Use Case                  | 1.5.Notify_Appointment <br> **history** created 18/09/2024 Jett Lam |
