@@ -10,7 +10,7 @@
 | Description               | Patients must sign-up with the system before accessing its features |
 | Actors                    | Patient |
 | Assumptions               | Patient has not used the service before |
-| Steps                     | 1. Patient accesses the service and is met with a login screen <br> 2. Patient chooses the "Sign-up" option <br> 3. Patient creates account: <br> &nbsp;&nbsp;&nbsp;3.1. Patient chooses a unqiue username <br> &nbsp;&nbsp;&nbsp;3.2. Patient enters their full name <br> &nbsp;&nbsp;&nbsp;3.3. Patient chooses a password |
+| Steps                     | 1. Patient accesses the service and is met with a login screen <br> 2. Patient chooses the "Sign-up" option <br> 3. Patient creates account: <br> &nbsp;&nbsp;&nbsp;&nbsp;3.1. Patient chooses a unqiue username <br> &nbsp;&nbsp;&nbsp;&nbsp;3.2. Patient enters their full name <br> &nbsp;&nbsp;&nbsp;&nbsp;3.3. Patient chooses a password |
 | Variations     (optional) | N/A |
 | Non-Functional (optional) | N/A |
 | Issues                    | N/A |
@@ -23,7 +23,7 @@
 | Description               | Patient undergoes a virtual assessment of their condition |
 | Actors                    | Patient |
 | Assumptions               | Patient is already signed into the application |
-| Steps                     | 1. Patient selects the "Virtual Triage" feature <br> 2. The application asks the patient for information in order to diagnose their condition: <br> &nbsp;&nbsp;&nbsp;2.1. A description of what they are feeling <br> &nbsp;&nbsp;&nbsp;2.2. A series of yes/no questions reagrding symptoms <br> 3. Application recommends next action based on assessment |
+| Steps                     | 1. Patient selects the "Virtual Triage" feature <br> 2. The application asks the patient for information in order to diagnose their condition: <br> &nbsp;&nbsp;&nbsp;&nbsp;2.1. A description of what they are feeling <br> &nbsp;&nbsp;&nbsp;&nbsp;2.2. A series of yes/no questions reagrding symptoms <br> 3. Application recommends next action based on assessment |
 | Variations     (optional) | N/A |
 | Non-Functional (optional) | N/A |
 | Issues                    | N/A |
