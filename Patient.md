@@ -32,10 +32,10 @@
 
 | Item                      | Description |
 |---------------------------|-------------|
-| Use Case                  | 1.3.Visit_ED <br> **history** created 18/09/2024 Jett Lam |
-| Description               |  |
-| Actors                    |  |
-| Assumptions               |  |
+| Use Case                  | 1.3.Visit_ED <br> **history** created 18/09/2024 Jett Lam, modified 25/09/2024 |
+| Description               | Mister Ed recommends patient visit the ED to undergo treatment |
+| Actors                    | Patient |
+| Assumptions               | Patient has already undergone virtual triage and received recommendation to visit ED |
 | Steps                     |  |
 | Variations     (optional) | N/A |
 | Non-Functional (optional) | N/A |
