@@ -8,7 +8,8 @@ TODO: add UML diagram
 | Description               | Add new healthcare facility to site database |
 | Actors                    | System Admin |
 | Assumptions               | Facility is not already stored in database |
-| Steps                     | **TODO**: Interactions between actors and system that are necessary to achieve goal |
+| Steps                     | 1. Admin logs in to Mister Ed <br> 2. Admin selects "Add Facility" <br> 3. Admin enters facility location and contact information <br> 4. Admin confirms information <br> 5. Facility is added to Mister Ed internal database |
+| Variations     (optional) | **TODO**: Any variations in the steps of a use case |
 | Non-Functional (optional) | **TODO**: List of non-functional requirements that the use case must meet |
 | Issues                    | N/A |
 
@@ -33,7 +34,7 @@ TODO: add UML diagram
 | Description               | Add user with healthcare staff role |
 | Actors                    | System Admin, healthcare staff member |
 | Assumptions               | Healthcare staff member is not already stored in database |
-| Steps                     | **TODO**: Interactions between actors and system that are necessary to achieve goal |
+| Steps                     | 1. Healthcare staff sends admin workplace and contact information via external channels <br> 2. Admin logs in to Mister Ed <br> 3. Admin selects "Add Healthcare Staff" <br> 4. Admin enters staff workplace location and contact information <br> 5. Admin confirms information <br> 6. Facility is added to Mister Ed internal database <br> 7. Healthcare staff is notified of account creation |
 | Variations     (optional) | **TODO**: Any variations in the steps of a use case |
 | Non-Functional (optional) | **TODO**: List of non-functional requirements that the use case must meet |
 | Issues                    | N/A |
