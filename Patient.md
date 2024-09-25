@@ -15,10 +15,10 @@
 
 | Item                      | Description |
 |---------------------------|-------------|
-| Use Case                  | 1.2.Virtual_Triage <br> **history** created 18/09/2024 Jett Lam |
-| Description               |  |
-| Actors                    |  |
-| Assumptions               |  |
+| Use Case                  | 1.2.Undergo_Virtual_Triage <br> **history** created 18/09/2024 Jett Lam, modified 25/09/2024 |
+| Description               | Patient undergoes a virtual assessment of their condition |
+| Actors                    | Patient |
+| Assumptions               | Patient is already signed into the application |
 | Steps                     |  |
 | Variations     (optional) | N/A |
 | Non-Functional (optional) | N/A |
