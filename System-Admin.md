@@ -62,5 +62,5 @@ TODO: add UML diagram
 | Assumptions               | None |
 | Steps                     | 1. Admin logs in to Mister Ed <br> 2. Admin selects "Edit Site Banner" <br> 3. Admin enters a banner message to display to all Mister Ed users <br> 4. Admin confirms information <br> 5. Banner is updated in Mister Ed layout seen by users upon accessing the server |
 | Variations     (optional) | **TODO**: Any variations in the steps of a use case |
-| Non-Functional (optional) | **TODO**: List of non-functional requirements that the use case must meet |
-| Issues                    | 1. Only administrators may perform the above actions <br> 2. Action must be reliable even when other Mister Ed services are inaccessible or under considerable strain |
+| Non-Functional (optional) | 1. Only administrators may perform the above actions <br> 2. Action must be reliable even when other Mister Ed services are inaccessible or under considerable strain |
+| Issues                    | N/A |
