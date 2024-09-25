@@ -46,7 +46,7 @@
 
 | Item                      | Description |
 |---------------------------|-------------|
-| Use Case                  | 1.4.Adjust triage prioritization |
+| Use Case                  | 1.4.Access patient medical history |
 | Description               |  |
 | Actors                    | Doctor |
 | Assumptions               |  |
