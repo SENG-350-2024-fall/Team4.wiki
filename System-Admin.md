@@ -9,9 +9,8 @@ TODO: add UML diagram
 | Actors                    | System Admin |
 | Assumptions               | Facility is not already stored in database |
 | Steps                     | **TODO**: Interactions between actors and system that are necessary to achieve goal |
-| Variations     (optional) | **TODO**: Any variations in the steps of a use case |
 | Non-Functional (optional) | **TODO**: List of non-functional requirements that the use case must meet |
-| Issues                    | **TODO**: List of issues that remain to be resolved |
+| Issues                    | N/A |
 
 
 
@@ -24,7 +23,7 @@ TODO: add UML diagram
 | Steps                     | **TODO**: Interactions between actors and system that are necessary to achieve goal |
 | Variations     (optional) | **TODO**: Any variations in the steps of a use case |
 | Non-Functional (optional) | **TODO**: List of non-functional requirements that the use case must meet |
-| Issues                    | **TODO**: List of issues that remain to be resolved |
+| Issues                    | N/A |
 
 
 
@@ -37,7 +36,7 @@ TODO: add UML diagram
 | Steps                     | **TODO**: Interactions between actors and system that are necessary to achieve goal |
 | Variations     (optional) | **TODO**: Any variations in the steps of a use case |
 | Non-Functional (optional) | **TODO**: List of non-functional requirements that the use case must meet |
-| Issues                    | **TODO**: List of issues that remain to be resolved |
+| Issues                    | N/A |
 
 
 
@@ -50,7 +49,7 @@ TODO: add UML diagram
 | Steps                     | **TODO**: Interactions between actors and system that are necessary to achieve goal |
 | Variations     (optional) | **TODO**: Any variations in the steps of a use case |
 | Non-Functional (optional) | **TODO**: List of non-functional requirements that the use case must meet |
-| Issues                    | **TODO**: List of issues that remain to be resolved |
+| Issues                    | N/A |
 
 
 
@@ -63,4 +62,4 @@ TODO: add UML diagram
 | Steps                     | **TODO**: Interactions between actors and system that are necessary to achieve goal |
 | Variations     (optional) | **TODO**: Any variations in the steps of a use case |
 | Non-Functional (optional) | **TODO**: List of non-functional requirements that the use case must meet |
-| Issues                    | **TODO**: List of issues that remain to be resolved |
+| Issues                    | N/A |
