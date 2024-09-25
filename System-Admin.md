@@ -34,7 +34,7 @@ TODO: add UML diagram
 | Description               | Add user with healthcare staff role |
 | Actors                    | System Admin, healthcare staff member |
 | Assumptions               | Healthcare staff member is not already stored in database |
-| Steps                     | 1. Healthcare staff sends admin workplace and contact information via external channels <br> 2. Admin logs in to Mister Ed <br> 3. Admin selects "Add Healthcare Staff" <br> 4. Admin enters staff workplace location and contact information <br> 5. Admin confirms information <br> 6. Facility is added to Mister Ed internal database <br> 7. Healthcare staff is notified of account creation |
+| Steps                     | 1. Healthcare staff sends admin workplace and contact information via external channels <br> 2. Admin logs in to Mister Ed <br> 3. Admin selects "Add Healthcare Staff" <br> 4. Admin enters staff workplace location and contact information <br> 5. Admin confirms information <br> 6. Staff member is added to Mister Ed internal database <br> 7. Healthcare staff is notified of account creation |
 | Variations     (optional) | **TODO**: Any variations in the steps of a use case |
 | Non-Functional (optional) | **TODO**: List of non-functional requirements that the use case must meet |
 | Issues                    | N/A |
@@ -47,7 +47,7 @@ TODO: add UML diagram
 | Description               | Modify user information for existing healthcare staff |
 | Actors                    | System Admin, healthcare staff member |
 | Assumptions               | None |
-| Steps                     | **TODO**: Interactions between actors and system that are necessary to achieve goal |
+| Steps                     | 1. Healthcare staff sends admin updated data regarding workplace, contact information, or retirement status <br> 2. Admin logs in to Mister Ed <br> 3. Admin selects "Edit Healthcare Staff Data" <br> 4. Admin selects the appropriate user account <br> 5. Admin enters updated information <br> 6. Admin confirms information <br> 7. Staff member information is updated within database <br> 8. Account owner is notified of updated information |
 | Variations     (optional) | **TODO**: Any variations in the steps of a use case |
 | Non-Functional (optional) | **TODO**: List of non-functional requirements that the use case must meet |
 | Issues                    | N/A |
