@@ -23,7 +23,7 @@
 | Description               | Patient undergoes a virtual assessment of their condition |
 | Actors                    | Patient |
 | Assumptions               | Patient is already signed into the application |
-| Steps                     |  |
+| Steps                     | 1. Patient selects the "Virtual Triage" feature <br> 2. The application asks the patient for information in order to diagnose their condition: <br> &nbsp;&nbsp;&nbsp;2.1. A description of what they are feeling <br> &nbsp;&nbsp;&nbsp;2.2. A series of yes/no questions reagrding symptoms <br> 3. Application recommends next action based on assessment |
 | Variations     (optional) | N/A |
 | Non-Functional (optional) | N/A |
 | Issues                    | N/A |
