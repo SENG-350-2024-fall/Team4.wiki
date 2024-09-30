@@ -1,9 +1,7 @@
 # Use Case Diagram
 ![](https://www.plantuml.com/plantuml/png/TOzDQiCm44RtEiM7zuNc9ziIjwIqqAnC3p18OsUeB1Lfl32bTs-GjJ0fsRsFznYOOrPAEetUUEuL6f5ak2YS9BOgCHYo6XEQRixA8retIcX06Qtv9lj50wCvozKbd5o37mDCcIrbHlCH1xmlzUVBuzgqpk6Lh7ZHkVhDsf-Zatw-JRQt9zwOl5ui9KQdrFUrs_q_TI_ThzEJ4qKdodYc43ZLvc1-JOk7f_B45Gfj2XNS5bnuLxYE_JBgEfWZ1pUD_Wy0)
 
-TODO: add UML diagram
-
-Base diagram I'll build off (WIP - copy/paste into PlantUML to work on it further):
+<!---
 @startuml
 left to right direction
 actor "System Admin" as A
@@ -16,12 +14,13 @@ package "Mister Ed" {
   usecase "Edit Site Banner" as UC5
 }
 A -> UC0
-A --> UC1
-A ---> UC2
-A ----> UC3
-A -----> UC4
-A ------> UC5
+A -> UC1
+A -> UC2
+A -> UC3
+A -> UC4
+A -> UC5
 @enduml
+-->
 
 
 
