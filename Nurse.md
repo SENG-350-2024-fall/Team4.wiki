@@ -1,6 +1,6 @@
-NURSE USE CASES
+#NURSE USE CASES
 
-1. Review Patient Triage Results
+##1. Review Patient Triage Results
 
 ![image](https://www.plantuml.com/plantuml/png/XOzFIyH034Vlyob-zE9f4VVFLHRskehi7ps7QTe6EZCooIYB-DsbKkdSl3t8Uo7Pgr6s4aOtScUmX2pzO6WbipT9qP6tbD4ybwpSW1ITTzECOZyocXD_27_YXKmu6YvPg6USMCjesk3B0KNPapAQwtjBnhWC_EVVASv6LlHty_NmKEk753l9uVufjTBTfcnPxrC875kQJfpRTTtEP_tNREhcjNf4yKPY4diSHMssjxLzJ3qaMe8DZFDDZSEixTotwpnMgyVfemNN2suMt2wuStkERGdZ3m00)
 
