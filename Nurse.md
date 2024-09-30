@@ -34,6 +34,7 @@ NURSE USE CASES
 | Issues | List of issues that remain to be resolved |
 
 3. Update Patient Information
+
 ![image](https://www.plantuml.com/plantuml/png/LOvDIWD144RtTOgFthZAnYHRYUX6415Z3b3qrCmqz8zqLGiYtbqcPcpTFQXNZ--WnjLQYXHbD5X13TDi648LRw5aOc-bmZsrgkB0Yj7JSkCyHO4xlGriWcUs8DdmaCTI4o-V3fy4D1NFAd17VXVOBFZvq7FhT7Vzw_JOwzo3zs8Sucfl_nKbUiFjgbufNiINEbpStL_tiKm8sSfvmV53JT95szCNqUYnsTmiSpfkE-uwxkaWUMWfVWC0)
 
 | Item | Description|
