@@ -50,8 +50,31 @@ NURSE USE CASES
 
 4. Schedule Follow-Up Appointments
 
-![image]()
+![image](https://www.plantuml.com/plantuml/png/LOzDQiCm44RtEiM7DrrbqVniIqgWK2YcDEG0GXhR0bbZf553ABrxhU0WT_Umt_SyFYRHKVBebQTE88pe-a5WNIGZZeFIHZYYQNDCr40dT4QLTphqdj2SpK0sp_J6tlDrSvdmEatiWemK93NuKK1EP7GgDWMBbiLrpkYIBr_yd6bsx_7BwVc_ByWJzAEUQxqkjkl5kwKmvs-GWT0IMNGSeUjvosYt7dtHjwFhuv2dXDFyE2tcVcr-S0yNXE_vyoq9ZOjsKB-gCzXiNifFLDnMt5NSLpoe8mMRH_y7)
 
-5. Monitor ED Resource Availability\
+| Item | Description|
+| ----------- | ----------- |
+| Use Case | UC-3 Screening Patient |
+| Description | Goal to be achieved by use case and sources for requirement |
+| Actors | List of actors involved in use case |
+| Assumptions | Conditions that must be true for use case to terminate successfully |
+| Steps | Interactions between actors and system that are necessary to achieve goal |
+| Variantions (Optional) | Any variations in the steps of a use case |
+| Non-Functional (Optional) | List of non-functional requirements that the use case must meet.|
+| Issues | List of issues that remain to be resolved |
 
-![image]()
+5. Monitor ED Resource Availability
+
+![image](https://www.plantuml.com/plantuml/png/NOszJWD130PxFyMdxLEHj2Zyq045AFHcptUnjBT6QoyeGhmxoe52HFT9dXblFRX5dmiL6GDXQ3hj0uCsoQ5MYNDOGthipIM17MEcuuthL0JfmQeUWRjRF8bRRrbmzSvQ-5MBnY7XamZeBfbTa7Pl0uSWzeBduEWE6q-cBmzsDnVdnelA1wvb-9TTmFKvU6yJj8Rzn0yUClzY6_eY6ZDMgykbVfhhlxcXhTIXp-KR)
+
+| Item | Description|
+| ----------- | ----------- |
+| Use Case | UC-3 Screening Patient |
+| Description | Goal to be achieved by use case and sources for requirement |
+| Actors | List of actors involved in use case |
+| Assumptions | Conditions that must be true for use case to terminate successfully |
+| Steps | Interactions between actors and system that are necessary to achieve goal |
+| Variantions (Optional) | Any variations in the steps of a use case |
+| Non-Functional (Optional) | List of non-functional requirements that the use case must meet.|
+| Issues | List of issues that remain to be resolved |
+
