@@ -48,6 +48,9 @@ NURSE USE CASES
 | Issues | List of issues that remain to be resolved |
 
 4. Schedule Follow-Up Appointments
+
 ![image]()
-5. Monitor ED Resource Availability
+
+5. Monitor ED Resource Availability\
+
 ![image]()
