@@ -8,11 +8,15 @@
 
 | Item | Description|
 | ----------- | ----------- |
-| Use Case | UC-3 Screening Patient |
-| Description | Goal to be achieved by use case and sources for requirement |
-| Actors | List of actors involved in use case |
-| Assumptions | Conditions that must be true for use case to terminate successfully |
-| Steps | Interactions between actors and system that are necessary to achieve goal |
+| Use Case | UC-3.1 Review Patient Triage Results |
+| Description | The nurse reviews virtual triage results provided by the system to ensure that patients are directed to the appropriate care. |
+| Actors | Nurse |
+| Assumptions | Patient has completed the virtual triage. |
+| Steps | 1. The nurse logs into the system.
+2. The system displays patients waiting for review.
+3. The nurse selects a patient and reviews the triage recommendation.
+4. The nurse confirms or modifies the triage recommendation.
+5. The system updates the patient's status |
 | Variantions (Optional) | Any variations in the steps of a use case |
 | Non-Functional (Optional) | List of non-functional requirements that the use case must meet.|
 | Issues | List of issues that remain to be resolved |
