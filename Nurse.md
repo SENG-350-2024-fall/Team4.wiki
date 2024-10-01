@@ -13,10 +13,10 @@
 | Actors | Nurse |
 | Assumptions | Patient has completed the virtual triage. |
 | Steps | 1. The nurse logs into the system.
-2. The system displays patients waiting for review.
-3. The nurse selects a patient and reviews the triage recommendation.
-4. The nurse confirms or modifies the triage recommendation.
-5. The system updates the patient's status |
+|2. The system displays patients waiting for review.
+|3. The nurse selects a patient and reviews the triage recommendation.
+|4. The nurse confirms or modifies the triage recommendation.
+|5. The system updates the patient's status |
 | Variantions (Optional) | Any variations in the steps of a use case |
 | Non-Functional (Optional) | List of non-functional requirements that the use case must meet.|
 | Issues | List of issues that remain to be resolved |
