@@ -29,7 +29,7 @@
 | Assumptions | The system has a queue of patients waiting to be seen. |
 | Steps | <ol><li>The nurse logs into the system.</li><li>The system displays the current patient queue.</li><li>The nurse selects a patient and checks the ED capacity.</li><li>The nurse notifies the patient when they should come to the ED.</li><li>The system updates the patient's status.</li></ol> |
 | Variations (Optional) | N/A |
-| Non-Functional (Optional) | N/A|
+| Non-Functional (Optional) | Notifications must be successfully delivered 99.9% of the time, ensuring patients receive timely updates.|
 | Issues | N/A |
 | Created By: | Osalira, Benjamin |
 | Date Created: | 09/25/24 modified 09/30/24|
@@ -44,7 +44,7 @@
 | Assumptions | The nurse has access to the patient’s record. |
 | Steps | <ol><li>The nurse logs into the system.</li><li>The nurse selects a patient’s record.</li><li>The nurse updates the relevant patient details (e.g., medical history, contact information).</li><li>The system saves the updates.</li></ol> |
 | Variations (Optional) | N/A |
-| Non-Functional (Optional) | N/A|
+| Non-Functional (Optional) | All patient data updates must be encrypted to ensure compliance with healthcare data privacy standards |
 | Issues | N/A |
 | Created By: | Osalira, Benjamin |
 | Date Created: | 09/25/24 modified 09/30/24|
@@ -59,7 +59,7 @@
 | Assumptions | The patient has completed their ED visit and requires follow-up care. |
 | Steps | <ol><li>The nurse logs into the system.</li><li>The nurse reviews the patient’s case and identifies the need for a follow-up appointment.</li><li>The nurse selects a follow-up date and time.</li><li>The system schedules the appointment and sends a notification to the patient.</li></ol> |
 | Variantions (Optional) | N/A |
-| Non-Functional (Optional) | N/A |
+| Non-Functional (Optional) | The interface for scheduling must allow the nurse to complete the process within 2 minutes, using no more than 5 clicks |
 | Issues | N/A |
 | Created By: | Osalira, Benjamin |
 | Date Created: | 09/25/24 modified 09/30/24|
@@ -75,7 +75,7 @@
 | Assumptions | The system is tracking resource availability in real time. |
 | Steps | <ol><li>The nurse logs into the system.</li><li>The system displays current resource usage (e.g., bed availability).</li><li>The nurse updates the status of resources (e.g., freeing up a bed).</li><li>The system updates the ED resource availability in real time.</li></ol> |
 | Variations (Optional) | N/A |
-| Non-Functional (Optional) | N/A |
+| Non-Functional (Optional) | The system must update the availability of ED resources in real-time, with a maximum delay of 5 seconds to reflect the current status of resources. |
 | Issues | N/A |
 | Created By: | Osalira, Benjamin |
 | Date Created: | 09/25/24 modified 09/30/24|
