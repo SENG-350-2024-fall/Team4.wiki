@@ -24,7 +24,7 @@
 | Description               | The doctor can request the patient to attend an in-person follow-up if deemed necessary based on the virtual triage. |
 | Actors                    | Doctor |
 | Assumptions               | Patient has access to receive notifications and transportation to the ED. |
-| Steps                     | 1. Sign in to the application <br> 2. Review patient's virtual triage information <br> 3. Click "Request in-person follow-up" <br> 4. Notify the patient of the required follow-up appointment via app or email |
+| Steps                     | 1. Sign in to the application <br> 2. Review patient's virtual triage information <br> 3. Click "Request in-person follow-up" <br> 4. Notify patient of the required follow-up appointment |
 | Variations     (optional) | N/A |
 | Non-Functional (optional) | N/A |
 | Issues                    | Network or system outages could delay the delivery of follow-up requests. |
@@ -37,7 +37,7 @@
 | Description               | Allows the doctor to monitor the current capacity and patient load in real-time at the emergency department. |
 | Actors                    | Doctor |
 | Assumptions               | System has access to real-time data on ED load and patient queue information. |
-| Steps                     | 1. Sign in to the application <br> 2. Access the "Monitor ED load" dashboard <br> 3. View the current number of patients and estimated wait times <br> 4. Adjust triage or suggest alternative actions if ED load is critical. |
+| Steps                     | 1. Sign in to the application <br> 2. Access the "Monitor ED load" dashboard <br> 3. View the current number of patients and estimated wait times <br> 4. Adjust triage or suggest alternative actions if ED load is critical |
 | Variations     (optional) | N/A |
 | Non-Functional (optional) | N/A |
 | Issues                    | System latency or lack of real-time data updates could affect decision-making. |
@@ -63,7 +63,7 @@
 | Description               | The doctor can adjust the prioritization of patients based on virtual triage data or new information provided. |
 | Actors                    | Doctor |
 | Assumptions               | Doctors have the admin role to make triage adjustments in real-time. |
-| Steps                     | 1. Sign in to the application <br> 2. Access the virtual triage results <br> 3. Modify the triage level (e.g., critical, urgent, non-urgent) <br> 4. Notify the patient of the updated triage status |
+| Steps                     | 1. Sign in to the application <br> 2. Access the virtual triage results <br> 3. Modify the triage level (e.g., critical, urgent, non-urgent) <br> 4. Notify patient of the updated triage status |
 | Variations     (optional) | N/A |
 | Non-Functional (optional) | N/A |
 | Issues                    | Inaccurate or delayed adjustments could result in delayed patient care. |
@@ -76,7 +76,7 @@
 | Description               | Doctors review the results of a patient’s virtual triage to determine the appropriate course of action. |
 | Actors                    | Doctor |
 | Assumptions               |  |
-| Steps                     | 1. Sign in to the application <br> 2. Review the virtual triage results for each patient <br> 3. Decide whether the patient should visit the ED, contact a GP, or follow an alternative course of action <br> 4. Notify the patient of the decision |
+| Steps                     | 1. Sign in to the application <br> 2. Review the virtual triage results for each patient <br> 3. Decide whether the patient should visit the ED, contact a GP, or follow an alternative course of action <br> 4. Notify patient of the decision |
 | Variations     (optional) | N/A |
 | Non-Functional (optional) | N/A |
 | Issues                    | Misinterpretation of virtual triage data could lead to incorrect recommendations. |
