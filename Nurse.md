@@ -12,10 +12,10 @@
 | Description | The nurse reviews virtual triage results provided by the system to ensure that patients are directed to the appropriate care. |
 | Actors | Nurse |
 | Assumptions | Patient has completed the virtual triage. |
-| Steps | <ol>**2.0 View Detailed Recipe**<li>The nurse logs into the system.</li><li>The system displays patients waiting for review.</li><li>The nurse selects a patient and reviews the triage recommendation.</li><li>The nurse confirms or modifies the triage recommendation.</li><li>The system updates the patient's status.</li></ol> |
-| Variantions (Optional) | Any variations in the steps of a use case |
-| Non-Functional (Optional) | List of non-functional requirements that the use case must meet.|
-| Issues | List of issues that remain to be resolved |
+| Steps | <ol><li>The nurse logs into the system.</li><li>The system displays patients waiting for review.</li><li>The nurse selects a patient and reviews the triage recommendation.</li><li>The nurse confirms or modifies the triage recommendation.</li><li>The system updates the patient's status.</li></ol> |
+| Variantions (Optional) | If the patient’s data is unavailable, the nurse is notified of the missing information and advised to contact technical support. |
+| Non-Functional (Optional) | The system must load patient triage results within 2 seconds of selection.|
+| Issues | N/A|
 
 2. Notify Patients of ED Availability
 
