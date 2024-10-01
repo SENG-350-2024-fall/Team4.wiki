@@ -13,7 +13,7 @@
 | Actors | Nurse |
 | Assumptions | Patient has completed the virtual triage. |
 | Steps | <ol><li>The nurse logs into the system.</li><li>The system displays patients waiting for review.</li><li>The nurse selects a patient and reviews the triage recommendation.</li><li>The nurse confirms or modifies the triage recommendation.</li><li>The system updates the patient's status.</li></ol> |
-| Variantions (Optional) | If the patient’s data is unavailable, the nurse is notified of the missing information and advised to contact technical support. |
+| Variations (Optional) | If the patient’s data is unavailable, the nurse is notified of the missing information and advised to contact technical support. |
 | Non-Functional (Optional) | The system must load patient triage results within 2 seconds of selection.|
 | Issues | N/A|
 
@@ -26,47 +26,47 @@
 | Actors | Nurse |
 | Assumptions | The system has a queue of patients waiting to be seen. |
 | Steps | <ol><li>The nurse logs into the system.</li><li>The system displays the current patient queue.</li><li>The nurse selects a patient and checks the ED capacity.</li><li>The nurse notifies the patient when they should come to the ED.</li><li>The system updates the patient's status.</li></ol> |
-| Variantions (Optional) | Any variations in the steps of a use case |
-| Non-Functional (Optional) | List of non-functional requirements that the use case must meet.|
-| Issues | List of issues that remain to be resolved |
+| Variations (Optional) | N/A |
+| Non-Functional (Optional) | N/A|
+| Issues | N/A |
 
 3. Update Patient Information
 
 | Item | Description|
 | ----------- | ----------- |
-| Use Case | UC-3 Screening Patient |
-| Description | Goal to be achieved by use case and sources for requirement |
-| Actors | List of actors involved in use case |
-| Assumptions | Conditions that must be true for use case to terminate successfully |
-| Steps | Interactions between actors and system that are necessary to achieve goal |
-| Variantions (Optional) | Any variations in the steps of a use case |
-| Non-Functional (Optional) | List of non-functional requirements that the use case must meet.|
-| Issues | List of issues that remain to be resolved |
+| Use Case | UC-3.3 Update Patient Information|
+| Description | The nurse updates a patient’s personal or medical information in the system as required. |
+| Actors |  Nurse |
+| Assumptions | The nurse has access to the patient’s record. |
+| Steps | <ol><li>The nurse logs into the system.</li><li>The nurse selects a patient’s record.</li><li>The nurse updates the relevant patient details (e.g., medical history, contact information).</li><li>The system saves the updates.</li></ol> |
+| Variations (Optional) | N/A |
+| Non-Functional (Optional) | N/A|
+| Issues | N/A |
 
 4. Schedule Follow-Up Appointments
 
 | Item | Description|
 | ----------- | ----------- |
-| Use Case | UC-3 Screening Patient |
-| Description | Goal to be achieved by use case and sources for requirement |
-| Actors | List of actors involved in use case |
-| Assumptions | Conditions that must be true for use case to terminate successfully |
-| Steps | Interactions between actors and system that are necessary to achieve goal |
-| Variantions (Optional) | Any variations in the steps of a use case |
-| Non-Functional (Optional) | List of non-functional requirements that the use case must meet.|
-| Issues | List of issues that remain to be resolved |
+| Use Case | UC-3.4 Schedule Follow-Up Appointments |
+| Description | The nurse schedules follow-up appointments for patients after an ED visit, if necessary. |
+| Actors | Nurse |
+| Assumptions | The patient has completed their ED visit and requires follow-up care. |
+| Steps | <ol><li>The nurse logs into the system.</li><li>The nurse reviews the patient’s case and identifies the need for a follow-up appointment.</li><li>The nurse selects a follow-up date and time.</li><li>The system schedules the appointment and sends a notification to the patient.</li></ol> |
+| Variantions (Optional) | N/A |
+| Non-Functional (Optional) | N/A.|
+| Issues | N/A |
 
 5. Monitor ED Resource Availability
 
 
 | Item | Description|
 | ----------- | ----------- |
-| Use Case | UC-3 Screening Patient |
-| Description | Goal to be achieved by use case and sources for requirement |
-| Actors | List of actors involved in use case |
-| Assumptions | Conditions that must be true for use case to terminate successfully |
-| Steps | Interactions between actors and system that are necessary to achieve goal |
-| Variantions (Optional) | Any variations in the steps of a use case |
-| Non-Functional (Optional) | List of non-functional requirements that the use case must meet.|
-| Issues | List of issues that remain to be resolved |
+| Use Case | UC-3.5 Monitor ED Resource Availability |
+| Description |The nurse monitors the availability of resources (beds, equipment) in the ED and updates the system accordingly. |
+| Actors | Nurse |
+| Assumptions | The system is tracking resource availability in real time. |
+| Steps | <ol><li>The nurse logs into the system.</li><li>The system displays current resource usage (e.g., bed availability).</li><li>The nurse updates the status of resources (e.g., freeing up a bed).</li><li>The system updates the ED resource availability in real time.</li></ol> |
+| Variations (Optional) | N/A |
+| Non-Functional (Optional) | N/A |
+| Issues | N/A |
 
