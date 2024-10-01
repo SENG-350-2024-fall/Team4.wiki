@@ -16,6 +16,8 @@
 | Variations (Optional) | If the patient’s data is unavailable, the nurse is notified of the missing information and advised to contact technical support. |
 | Non-Functional (Optional) | The system must load patient triage results within 2 seconds of selection.|
 | Issues | N/A|
+| Created By: | Osalira, Benjamin |
+| Date Created: | 09/25/24 modified 09/30/24|
 
 2. Notify Patients of ED Availability
 
@@ -29,6 +31,8 @@
 | Variations (Optional) | N/A |
 | Non-Functional (Optional) | N/A|
 | Issues | N/A |
+| Created By: | Osalira, Benjamin |
+| Date Created: | 09/25/24 modified 09/30/24|
 
 3. Update Patient Information
 
@@ -42,6 +46,8 @@
 | Variations (Optional) | N/A |
 | Non-Functional (Optional) | N/A|
 | Issues | N/A |
+| Created By: | Osalira, Benjamin |
+| Date Created: | 09/25/24 modified 09/30/24|
 
 4. Schedule Follow-Up Appointments
 
@@ -55,6 +61,8 @@
 | Variantions (Optional) | N/A |
 | Non-Functional (Optional) | N/A |
 | Issues | N/A |
+| Created By: | Osalira, Benjamin |
+| Date Created: | 09/25/24 modified 09/30/24|
 
 5. Monitor ED Resource Availability
 
@@ -69,4 +77,6 @@
 | Variations (Optional) | N/A |
 | Non-Functional (Optional) | N/A |
 | Issues | N/A |
+| Created By: | Osalira, Benjamin |
+| Date Created: | 09/25/24 modified 09/30/24|
 
