@@ -7,7 +7,7 @@
 
 | Item                      | Description |
 |---------------------------|-------------|
-| Use Case                  | 1.1. Send patient information to other departments. | 
+| Use Case                  | 2.1. Send patient information to other departments. | 
 | Description               | Doctor can refer patient to primary care physician or any other specialists. |
 | Actors                    | Doctor |
 | Assumptions               | The contact information for other offices has already been added into the system. |
@@ -20,7 +20,7 @@
 
 | Item                      | Description |
 |---------------------------|-------------|
-| Use Case                  | 1.2. Request the patient for in-person follow up. |
+| Use Case                  | 2.2. Request the patient for in-person follow up. |
 | Description               | The doctor can request the patient to attend an in-person follow-up if deemed necessary based on the virtual triage. |
 | Actors                    | Doctor |
 | Assumptions               | Patient has access to receive notifications and transportation to the ED. |
@@ -33,7 +33,7 @@
 
 | Item                      | Description |
 |---------------------------|-------------|
-| Use Case                  | 1.3. Monitor ED load. |
+| Use Case                  | 2.3. Monitor ED load. |
 | Description               | Allows the doctor to monitor the current capacity and patient load in real-time at the emergency department. |
 | Actors                    | Doctor |
 | Assumptions               | System has access to real-time data on ED load and patient queue information. |
@@ -46,7 +46,7 @@
 
 | Item                      | Description |
 |---------------------------|-------------|
-| Use Case                  | 1.4. Access patient medical history. |
+| Use Case                  | 2.4. Access patient medical history. |
 | Description               | The doctor can access and review the patient’s previous medical records to make informed triage decisions. |
 | Actors                    | Doctor |
 | Assumptions               | Patient records are properly stored and integrated within the system. |
@@ -59,7 +59,7 @@
 
 | Item                      | Description |
 |---------------------------|-------------|
-| Use Case                  | 1.5. Adjust triage prioritization. |
+| Use Case                  | 2.5. Adjust triage prioritization. |
 | Description               | The doctor can adjust the prioritization of patients based on virtual triage data or new information provided. |
 | Actors                    | Doctor |
 | Assumptions               | Doctors have the admin role to make triage adjustments in real-time. |
@@ -72,7 +72,7 @@
 
 | Item                      | Description |
 |---------------------------|-------------|
-| Use Case                  | 1.6. Review virtual triage results. |
+| Use Case                  | 2.6. Review virtual triage results. |
 | Description               | Doctors review the results of a patient’s virtual triage to determine the appropriate course of action. |
 | Actors                    | Doctor |
 | Assumptions               |  |
