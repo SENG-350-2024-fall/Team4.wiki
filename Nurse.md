@@ -53,7 +53,7 @@
 | Assumptions | The patient has completed their ED visit and requires follow-up care. |
 | Steps | <ol><li>The nurse logs into the system.</li><li>The nurse reviews the patient’s case and identifies the need for a follow-up appointment.</li><li>The nurse selects a follow-up date and time.</li><li>The system schedules the appointment and sends a notification to the patient.</li></ol> |
 | Variantions (Optional) | N/A |
-| Non-Functional (Optional) | N/A.|
+| Non-Functional (Optional) | N/A |
 | Issues | N/A |
 
 5. Monitor ED Resource Availability
