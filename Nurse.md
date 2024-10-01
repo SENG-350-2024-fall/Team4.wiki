@@ -29,7 +29,7 @@
 | Assumptions | The system has a queue of patients waiting to be seen. |
 | Steps | <ol><li>The nurse logs into the system.</li><li>The system displays the current patient queue.</li><li>The nurse selects a patient and checks the ED capacity.</li><li>The nurse notifies the patient when they should come to the ED.</li><li>The system updates the patient's status.</li></ol> |
 | Variations (Optional) | N/A |
-| Non-Functional (Optional) | Notifications must be successfully delivered 99.9% of the time, ensuring patients receive timely updates.|
+| Non-Functional (Optional) | Notifications must be successfully delivered 99.9% of the time so that the patients receive timely updates.|
 | Issues | N/A |
 | Created By: | Osalira, Benjamin |
 | Date Created: | 09/25/24 modified 09/30/24|
