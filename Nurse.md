@@ -1,6 +1,5 @@
 ## Use Case Diagram
 
-![Screenshot 2024-10-09 150108](https://github.com/user-attachments/assets/f8ee975c-4664-49eb-b498-c2f50f4a1d61)
 ![Screenshot 2024-10-09 151030](https://github.com/user-attachments/assets/3da6f705-ff40-4924-8d90-111853bf1153)
 
 ## Use Case Descriptions
