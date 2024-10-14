@@ -47,9 +47,9 @@ The Entity Relationship Diagram (ERD) for the Mister Ed Medical Information Syst
    - **Description:** A facility handles multiple appointments for different patients. This relationship ensures that each facility's scheduling system is kept up-to-date and resource management is optimized. It can be read as "A Facility handles several Appointments" or "An Appointment is handled by a Facility."
 
 9. **Patient to Notifications:**
-   - **Relationship Name:** "Receives"
-   - **Relationship Type:** One-to-Many
-   - **Description:** Patients receive multiple notifications about their appointments, triage results, and other system updates. The system ensures patients are kept informed about their healthcare journey. It can be read as "A Patient receives multiple Notifications" or "A Notification is received by a Patient."
+  - **Relationship Name:** "Receives"
+  - **Relationship Type:** One-to-Many
+  - **Description:** Patients receive multiple notifications about their appointments, triage results, and other system updates. The system ensures patients are kept informed about their healthcare journey. It can be read as "A Patient receives multiple Notifications" or "A Notification is received by a Patient."
 
 10. **Follow-up Appointments to Doctor and Nurse:**
    - **Relationship Name:** "Scheduled By"
