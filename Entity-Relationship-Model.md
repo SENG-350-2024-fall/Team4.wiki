@@ -1,6 +1,6 @@
 ### Entity Relationship Diagram
 
-![Entity Relationship Diagram - How to](https://github.com/user-attachments/assets/003c5ebd-4fb6-4204-a855-4a6522f4e058)
+![Entity Relationship Diagram - How to (1)](https://github.com/user-attachments/assets/c6f034d2-12f7-4995-85bd-5f4f90a685c5)
 
 The Entity Relationship Diagram (ERD) for the Mister Ed Medical Information System represents the system's data structure visually. Identify and define the system's key entities, attributes, and relationships. The diagram is crucial for understanding how the system's data is structured and how the different entities interact with one another. It's helpfull for clarifying the system's functionality, including how data flows through the various components and how the entities are interrelated.
 
@@ -47,11 +47,11 @@ The Entity Relationship Diagram (ERD) for the Mister Ed Medical Information Syst
    - **Description:** A facility handles multiple appointments for different patients. This relationship ensures that each facility's scheduling system is kept up-to-date and resource management is optimized. It can be read as "A Facility handles several Appointments" or "An Appointment is handled by a Facility."
 
 9. **Patient to Notifications:**
-  - **Relationship Name:** "Receives"
-  - **Relationship Type:** One-to-Many
-  - **Description:** Patients receive multiple notifications about their appointments, triage results, and other system updates. The system ensures patients are kept informed about their healthcare journey. It can be read as "A Patient receives multiple Notifications" or "A Notification is received by a Patient."
+   - **Relationship Name:** "Receives"
+   - **Relationship Type:** One-to-Many
+   - **Description:** Patients receive multiple notifications about their appointments, triage results, and other system updates. The system ensures patients are kept informed about their healthcare journey. It can be read as "A Patient receives multiple Notifications" or "A Notification is received by a Patient."
 
 10. **Follow-up Appointments to Doctor and Nurse:**
-   - **Relationship Name:** "Scheduled By"
-   - **Relationship Type:** One-to-Many (with Nurse) and One-to-One (with Doctor)
-   - **Description:** Follow-up appointments are scheduled by nurses for multiple patients, and each appointment is assigned to a specific doctor. This ensures that the correct doctor sees the patient based on the triage results. It can be interpreted as "A Follow-up Appointment is scheduled by a Nurse and assigned to a Doctor."
+    - **Relationship Name:** "Scheduled By"
+    - **Relationship Type:** One-to-Many (with Nurse) and One-to-One (with Doctor)
+    - **Description:** Follow-up appointments are scheduled by nurses for multiple patients, and each appointment is assigned to a specific doctor. This ensures that the correct doctor sees the patient based on the triage results. It can be interpreted as "A Follow-up Appointment is scheduled by a Nurse and assigned to a Doctor."
