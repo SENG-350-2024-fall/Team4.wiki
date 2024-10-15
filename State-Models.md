@@ -43,3 +43,7 @@ The Nurse State Machine Diagram visually represents the various states a nurse c
    - The nurse can send notifications to patients regarding ED availability or updates on their appointments or triage results.
    - **Transition:**
      - Once notifications are sent, the system directs the nurse back to the Homepage.
+
+
+### Virtual Triage State Machine Diagram
+![StateMachine1](https://github.com/user-attachments/assets/3b0aa4f7-d08f-4f28-8ae3-cce24b68bc73)
