@@ -6,7 +6,7 @@ The Class Diagram represents the static structure of the Mister Ed Medical Infor
 
 ### Diagram Explanation
 
-#### Relationships:
+**Relationships:**
 
 1. **Patient ↔ Appointment:**
    - **Multiplicity:** 1-to-many. A patient can book many appointments.
