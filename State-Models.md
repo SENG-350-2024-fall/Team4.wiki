@@ -1,4 +1,4 @@
-### Nurse State Machine Diagram 
+## Nurse State Machine Diagram 
 
 ![Entity Relationship Diagram - Page 3 (1)](https://github.com/user-attachments/assets/39818583-2111-4692-a695-3d8a7da91145)
 
@@ -45,5 +45,7 @@ The Nurse State Machine Diagram visually represents the various states a nurse c
      - Once notifications are sent, the system directs the nurse back to the Homepage.
 
 <br><br>
-### Virtual Triage State Machine Diagram
+## Virtual Triage State Machine Diagram
 ![StateMachine1](https://github.com/user-attachments/assets/3b0aa4f7-d08f-4f28-8ae3-cce24b68bc73)
+
+### Diagram Explanation
