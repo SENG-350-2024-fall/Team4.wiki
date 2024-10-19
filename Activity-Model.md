@@ -1,1 +1,3 @@
-![Activity](https://github.com/user-attachments/assets/81fa1c76-bede-4982-ba2e-b3f9cf092984)
+![Activity](https://github.com/user-attachments/assets/d3945a51-2b07-41e8-87ae-a135c98672ad)
+<br><br>
+The activity diagram outlines the main process of the Mister Ed system. The activity begins with a Patient logging into the Mister Ed system. The Mister Ed system then displays the home page to the Paitient, who then chooses to begin the virtual triage. Mister Ed uses the triage to assess the condition of the Patient, and will either NOT recommend a visit to the ER (reaching the End of the activity), or it WILL recommend a visit to the ER and proceed to the booking process. After the Patient has booked their appointment, the Hospital Staff will need to confirm the booking. Mister Ed will then notify the Patient once their appointment is ready, reaching the End of the activity.
