@@ -49,3 +49,31 @@ The Nurse State Machine Diagram visually represents the various states a nurse c
 ![StateMachine1](https://github.com/user-attachments/assets/3b0aa4f7-d08f-4f28-8ae3-cce24b68bc73)
 
 ### Diagram Explanation
+
+**States and Transitions**
+
+1. **Undergo assessment:**
+   - This is the initial state where a patient chooses to undergo a virtual health assessment.
+   - **Transitions:**
+     - Patient enters symptoms into Mister Ed.
+
+2. **Recieve diagnosis:**
+   - Mister Ed cross-references the provided symptoms with a list of known ailments.
+   - **Transitions:**
+     - Not enough information to provide diagnosis. Ask patient for more info.
+     - Diagnosis provided but no ER visit necessary. END.
+     - Diagnosis provided and ER visit recommended but patient chooses not to book appointment. END.
+     - Diagnosis provided and ER visit recommended, patient wants to book appointment.
+
+3. **Book appointment:**
+   - Patient chooses a nearby hospital and is automatically given the next available appointment time.
+   - **Transitions:**
+     - Patient cancels process and is returned to initial assessment screen.
+     - No appointments available at nearby hospitals. END.
+     - Appointment booked. Pending confirmation from hospital staff.
+
+4. **Notify appointment confirmed:**
+   - Alert patient that appointment has been confirmed by hospital staff.
+   - **Transitions:**
+     - Wait for appointment time before sending a notification.
+     - Patient confirms that they are headed to ER. END.
