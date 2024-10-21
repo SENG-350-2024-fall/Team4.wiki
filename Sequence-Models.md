@@ -15,7 +15,8 @@ Sequence of actions:
 5. **beginVirtualTriage**
    - From `Patient` to `Mister Ed`
 6. **recommendVisitER**
-   - From `Mister Ed` to `Patient`
+   - From `Mister Ed` to `Patient`<br>
+------------------------------------------------
 Optional: [patient chooses to book appointment]
 7. **bookAppointment**
    - From `Patient` to `Mister Ed`
