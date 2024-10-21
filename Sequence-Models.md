@@ -46,3 +46,18 @@
 4. **patientHistoryReturned**
    - From `UserDatabase` to `Doctor`
 
+## Adjust Triage Priority Sequence Diagram
+
+![Triage drawio](https://github.com/user-attachments/assets/3a22cfc0-ddad-4154-b7f5-1e4e4de8c1ed)
+
+### Description
+#### Sequence of actions:
+1. **adjustTriagePriority**
+   - From `Doctor` to `HomePage`
+2. **adjustTriagePriority(Patient, Priority)**
+   - From `HomePage` to `TriageSection`
+3. **updateTriagePriority(Patient, Priority)**
+   - From `TriageSection` to `UserDatabase`
+4. **priorityAdjusted**
+   - From `UserDatabase` to `Doctor`
+
