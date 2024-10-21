@@ -16,7 +16,8 @@ Sequence of actions:
    - From `Patient` to `Mister Ed`
 6. **recommendVisitER**
    - From `Mister Ed` to `Patient
-<br><br>***Optional: [patient chooses to book appointment]***<br>
+
+Optional: [patient chooses to book appointment]<br>
 7. **bookAppointment**
    - From `Patient` to `Mister Ed`
 8. **confirmBooking**
