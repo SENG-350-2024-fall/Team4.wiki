@@ -82,4 +82,16 @@ The Nurse State Machine Diagram visually represents the various states a nurse c
 ## Login State Machine Diagram
 
 ![](https://private-user-images.githubusercontent.com/157174496/376001534-b55f26dd-b9f5-48bb-b18f-e9009e181b20.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjk0ODAyNDUsIm5iZiI6MTcyOTQ3OTk0NSwicGF0aCI6Ii8xNTcxNzQ0OTYvMzc2MDAxNTM0LWI1NWYyNmRkLWI5ZjUtNDhiYi1iMThmLWU5MDA5ZTE4MWIyMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDIxJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAyMVQwMzA1NDVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mNWNkNGQyZGFhMzkzYWZjMzIyNmVlNGNmZTdkMmQ0OWNkMGY2N2RmODViYWQ0OTZkOTM3YjZkZTIyMDI0MGFjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.gyBLboF6zwjYSLkDe8NDgt_F30Vky31ipb_q3QDCQlc)
+
+### Diagram Explanation:
+
 This diagram shows the process of logging in to Mister Ed. The process begins at the homepage, and when the user clicks "login" the system enters the login page state is entered. If incorrect login info is entered, the state stays the same. If the user chooses to sign up an account, the system switches to a sign-up screen after which the user is logged in with the new account, and if the user correctly enters login info the site grants access for the user.
+
+<br><br>
+## Add Facility State Machine Diagram
+
+![](https://private-user-images.githubusercontent.com/157174496/376002013-a2ba8221-75ad-4e6a-81e4-da8f04b4fb8c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjk0ODAyNDUsIm5iZiI6MTcyOTQ3OTk0NSwicGF0aCI6Ii8xNTcxNzQ0OTYvMzc2MDAyMDEzLWEyYmE4MjIxLTc1YWQtNGU2YS04MWU0LWRhOGYwNGI0ZmI4Yy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDIxJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAyMVQwMzA1NDVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03Y2Y4OTc5NmJlZDIwZjgxZDdhNzEwNzkyZDQ0NTNmZDA0NTI3MjZlNjFkMjg3NzA1MjQzZTQ0ODJkODY5YWUxJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.kyE1zKu3wjkc8AG3bGCPyeeHun-9AGp_ynyrIOrTWvg)
+
+### Diagram Explanation:
+
+This diagram shows the process of adding a new facility to the Mister Ed database. This is a linear process in which the system can move through the steps of adding a new facility (shown left-to-right), or cancel actions to return to a previous state (shown right-to-left).
