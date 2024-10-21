@@ -3,7 +3,7 @@
 ![SequenceDiagram1](https://github.com/user-attachments/assets/70522b9d-b48b-4ba3-b5ff-33ede0617da3)
 
 ### Description
-Sequence of actions:
+#### Sequence of actions:
 1. **login(username, password)**
    - From `Patient` to `Mister Ed`
 2. **verifyCredentials(username, password)**
@@ -17,7 +17,8 @@ Sequence of actions:
 6. **recommendVisitER**
    - From `Mister Ed` to `Patient
 
-Optional: [patient chooses to book appointment]<br>
+#### Optional:
+[patient chooses to book appointment]
 7. **bookAppointment**
    - From `Patient` to `Mister Ed`
 8. **confirmBooking**
