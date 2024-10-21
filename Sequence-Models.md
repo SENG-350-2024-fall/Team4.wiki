@@ -29,3 +29,20 @@
    - From `Mister Ed` to `Patient`
 11. **notifyAppointmentReady**
    - From `Mister Ed` to `Patient`
+
+
+## View Patient History Sequence Diagram
+
+![Patient_History drawio](https://github.com/user-attachments/assets/8fe0f50d-8b85-4326-8efc-907b75363a34)
+
+### Description
+#### Sequence of actions:
+1. **viewPatientHistory**
+   - From `Doctor` to `HomePage`
+2. **viewPatientHistory(Patient)**
+   - From `HomePage` to `PatientProfile`
+3. **getPatientHistory(Patient)**
+   - From `PatientProfile` to `UserDatabase`
+4. **patientHistoryReturned**
+   - From `UserDatabase` to `Doctor`
+
