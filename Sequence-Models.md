@@ -18,7 +18,7 @@
    - From `Mister Ed` to `Patient
 
 #### Optional:
-[patient chooses to book appointment]
+[patient chooses to book appointment]<br>
 7. **bookAppointment**
    - From `Patient` to `Mister Ed`
 8. **confirmBooking**
