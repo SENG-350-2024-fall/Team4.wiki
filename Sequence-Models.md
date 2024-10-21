@@ -4,5 +4,5 @@
 
 ### Description
 **Sequence of actions**:
-1. *login(username, password)*
-   - From **Patient** to **Mister Ed**
+1. **login(username, password)**
+   - *From* Patient *to* Mister Ed
