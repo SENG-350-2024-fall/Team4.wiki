@@ -77,3 +77,9 @@ The Nurse State Machine Diagram visually represents the various states a nurse c
    - **Transitions:**
      - Wait for appointment time before sending a notification.
      - Patient confirms that they are headed to ER. END.
+
+<br><br>
+## Login State Machine Diagram
+
+![](https://private-user-images.githubusercontent.com/157174496/376001534-b55f26dd-b9f5-48bb-b18f-e9009e181b20.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjk0ODAyNDUsIm5iZiI6MTcyOTQ3OTk0NSwicGF0aCI6Ii8xNTcxNzQ0OTYvMzc2MDAxNTM0LWI1NWYyNmRkLWI5ZjUtNDhiYi1iMThmLWU5MDA5ZTE4MWIyMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDIxJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAyMVQwMzA1NDVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mNWNkNGQyZGFhMzkzYWZjMzIyNmVlNGNmZTdkMmQ0OWNkMGY2N2RmODViYWQ0OTZkOTM3YjZkZTIyMDI0MGFjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.gyBLboF6zwjYSLkDe8NDgt_F30Vky31ipb_q3QDCQlc)
+This diagram shows the process of logging in to Mister Ed. The process begins at the homepage, and when the user clicks "login" the system enters the login page state is entered. If incorrect login info is entered, the state stays the same. If the user chooses to sign up an account, the system switches to a sign-up screen after which the user is logged in with the new account, and if the user correctly enters login info the site grants access for the user.
