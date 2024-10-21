@@ -38,7 +38,7 @@ Process 4.0: Appointment Management
 
 Patients send requests for appointments or changes. The system stores or updates this information in the database and confirms the appointment to the patient.
 
-Process 5.0: Database
+Data store 5.0: SQLite Database
 
 The database stores and retrieves patient triage, ED load, and appointment data for various processes in the system.
 
