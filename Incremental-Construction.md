@@ -1,4 +1,6 @@
 ## Construction Goals
-### Milestone 2 
-### Milestone 3 
+### Milestone 2
+Setup basic structure of backend (Python) and frontend (VUE js).
+Add login page, home page, navigation bar, and virtual triage page to frontend (does not need to be fully implemented).
+### Milestone 3
 ### Milestone 4
