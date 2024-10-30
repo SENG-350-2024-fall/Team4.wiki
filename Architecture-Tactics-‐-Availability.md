@@ -1,1 +1,9 @@
 ## Tactics
+TODO - what does this mean? "include your checklist or set of questions/criteria to assess and evaluate architecture tactic"
+
+### Exception handling
+If a database query fails, the frontend must handle the situation appropriately and notify the user of what went wrong.
+
+Testing Criteria:
+* If the backend database cannot be accessed within a given time frame, the frontend must issue an error signalling the backend connection has timed out.
+* If a query made to the backend is invalid, the backend must issue an error, and the frontend must display an error message saying that the query is invalid.
