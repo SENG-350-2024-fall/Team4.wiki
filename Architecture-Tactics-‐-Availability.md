@@ -12,4 +12,5 @@ Testing Criteria:
 If the primary database is unreachable, swap to a secondary backup database untill the primary is repaired.
 
 Testing Criteria:
-* If the primary database does not respond to a query, forward the request to the secondary database instead.
+* If the primary database does not respond to a query, forward the request to the backup database instead.
+* If the backup database is also unreachable, show an error
