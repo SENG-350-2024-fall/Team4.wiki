@@ -9,3 +9,6 @@ The Decorator pattern adds specific features to individual objects dynamically, 
 
 ### Chain of Responsibility
 The Chain of Responsibility pattern delegates a request along a chain of handlers until one can process it. In Mister Ed, this is used for triage requests, where the system sequentially checks patient conditions. For instance, basic symptoms might be assessed first to recommend self-care, then more advanced handlers determine if an in-person visit or ED admission is necessary. This approach allows Mister Ed to process triage requests with flexibility, only escalating cases when required.
+
+### Facade
+The Facade pattern provides a simplified interface to a complex system, allowing components to interact with various subsystems through a single unified interface. In Mister Ed, the Facade pattern simplifies interactions for the user interface by centralizing access to functionalities such as patient data management, notification services, and ED resource monitoring. For instance, when the nurse needs to review patient triage results, check ED resource availability, or notify a patient, the SystemFacade class provides these actions through a single entry point, reducing direct dependencies on multiple backend systems.
