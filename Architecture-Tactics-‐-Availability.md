@@ -1,5 +1,4 @@
 ## Tactics
-TODO - what does this mean? "include your checklist or set of questions/criteria to assess and evaluate architecture tactic"
 
 ### Exception handling
 If a database query fails, the frontend must handle the situation appropriately and notify the user of what went wrong.
@@ -24,3 +23,9 @@ Testing Criteria:
 * If the authentication fails (e.g., due to incorrect credentials or expired tokens), the frontend must display a clear error message indicating that the user must log in or re-authenticate.
 * If the backend detects a suspicious or unauthorized access attempt, it must log the attempt and notify the frontend of a security alert.
 * If a user session expires while they are actively using the application, the system should prompt them to re-authenticate and handle any unsaved data gracefully.
+
+### Ping/Echo
+To ensure the system is functional at all times, the backend should ping the frontend on a regular basis to signal that the connection still exists.
+
+Testing Criteria:
+* The frontend should display an error when idling if there is no ping received after 2 minutes since the previous ping.
