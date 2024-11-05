@@ -29,3 +29,12 @@ To ensure the system is functional at all times, the backend should ping the fro
 
 Testing Criteria:
 * The frontend should display an error when idling if there is no ping received after 2 minutes since the previous ping.
+
+### Load Balancing
+Load balancing distributes incoming requests across multiple servers or system instances to prevent any one resource from being overwhelmed, enhancing system availability and responsiveness. In Mister Ed, load balancing can ensure that requests from multiple users (patients, nurses, doctors) are handled efficiently, especially during peak usage times.
+
+**Testing Criteria:**
+* Simulate multiple concurrent requests to verify that the load is distributed across available servers.
+* If one server becomes unresponsive, ensure that requests are seamlessly rerouted to operational servers without user disruption.
+* Monitor response times during high traffic periods to ensure they remain within acceptable limits.
+* Ensure that, if a server fails, the system can reroute and maintain consistent performance for users interacting with the application.
