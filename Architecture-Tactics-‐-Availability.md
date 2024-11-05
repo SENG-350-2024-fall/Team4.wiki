@@ -14,3 +14,13 @@ If the primary database is unreachable, swap to a secondary backup database unti
 Testing Criteria:
 * If the primary database does not respond to a query, forward the request to the backup database instead.
 * If the backup database is also unreachable, show an error
+
+### Authenticate Actors
+The system must verify the identity of users and other entities before allowing access to resources or services. This ensures that only authorized actors can interact with secure data or perform specific actions.
+
+Testing Criteria:
+
+* When a user attempts to access restricted resources or features, the system should require them to log in or provide a valid authentication token.
+* If the authentication fails (e.g., due to incorrect credentials or expired tokens), the frontend must display a clear error message indicating that the user must log in or re-authenticate.
+* If the backend detects a suspicious or unauthorized access attempt, it must log the attempt and notify the frontend of a security alert.
+* If a user session expires while they are actively using the application, the system should prompt them to re-authenticate and handle any unsaved data gracefully.
