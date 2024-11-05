@@ -9,9 +9,3 @@ The Decorator pattern adds specific features to individual objects dynamically, 
 
 ### Chain of Responsibility
 The Chain of Responsibility pattern delegates a request along a chain of handlers until one can process it. In Mister Ed, this is used for triage requests, where the system sequentially checks patient conditions. For instance, basic symptoms might be assessed first to recommend self-care, then more advanced handlers determine if an in-person visit or ED admission is necessary. This approach allows Mister Ed to process triage requests with flexibility, only escalating cases when required.
-
-
-### Further ideas for design patterns to describe in here
-* Abstraction (I think that's the term used in the slides) - applies to JSON database?
-* Inheritance - could be used for applying sidebar to different pages, or have the different user-type sidebars inherit from each other?
-* 1-2 more...
