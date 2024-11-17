@@ -87,6 +87,7 @@
 
 # Referenced Materials
 > This section provides citations for each reference document.
+
 | Short Name     | Reference                                                                |
 |----------------|--------------------------------------------------------------------------|
 | Name 1         | Reference 1                                                              |
@@ -96,6 +97,7 @@
 
 # Glossary and Acronyms
 > List of definitions of special terms and acronyms used in the SAD. If terms are used in the SAD that are also used in t a parent SAD and the definition is different, this section explains why.
+
 | Term           | Definition                                                               |
 |----------------|--------------------------------------------------------------------------|
 | Term 1         | Definition 1                                                             |
