@@ -1,0 +1,2 @@
+- [Architecture Tactics - Availability](https://github.com/SENG-350-2024-fall/Team4/wiki/Architecture-Tactics-%E2%80%90-Availability)
+- [Design Patterns](https://github.com/SENG-350-2024-fall/Team4/wiki/Design-Patterns)
