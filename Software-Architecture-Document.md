@@ -81,6 +81,17 @@
 <br>
 
 ## Module View
+### Primary Presentation
+![Comp](https://github.com/user-attachments/assets/c96610ee-ba29-47d0-a4fb-1756461f537b)
+
+### Element Catalog
+
+### Variability Guide
+
+### Other Information
+
+### Parent View
+
 
 <br>
 
