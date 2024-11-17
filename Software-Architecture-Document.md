@@ -78,6 +78,18 @@
 > 5. Parent View
 > - If the current view is the refinement of another view, indicate which one
 
+<br>
+
+## Module View
+
+<br>
+
+## C&C View
+
+<br>
+
+## Allocation View
+
 <br><br>
 
 # Mapping Between Views
