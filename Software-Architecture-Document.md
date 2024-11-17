@@ -5,77 +5,78 @@
 <br>
 
 ## How the SAD is Organized
-`This section provides a narrative description of the seven major sections of the SAD and the overall contents of each. Readers seeking specific information can use this section to help them locate it more quickly.`
+> This section provides a narrative description of the seven major sections of the SAD and the overall contents of each. Readers seeking specific information can use this section to help them locate it more quickly.
 
 <br><br>
 
 # Architecture Background
 ## Problem Background
-`The sub-parts of this section explain the constraints that provided the significant influence over the architecture.`
+> The sub-parts of this section explain the constraints that provided the significant influence over the architecture.
 
 <br>
 
 ### System Overview
-`This section describes the general function and purpose for the system or subsystem whose architecture is described in this SAD.`
+> This section describes the general function and purpose for the system or subsystem whose architecture is described in this SAD.
 
 <br>
 
 ### Context
-[This section describes the goals and major contextual factors for the software architecture. The section includes a description of the role software architecture plays in the life cycle, the relationship to system engineering results and artifacts, and any other relevant factors.]
+> This section describes the goals and major contextual factors for the software architecture. The section includes a description of the role software architecture plays in the life cycle, the relationship to system engineering results and artifacts, and any other relevant factors.
 
 <br>
 
 ### Driving Requirements
-[This section lists the functional requirements quality attributes and design constraints. It may point to a separate requirements document.]
+> This section lists the functional requirements quality attributes and design constraints. It may point to a separate requirements document.
 
 <br>
 
 ## Solution Background
-[The sub-parts of this section provide a description of why the architecture is the way that it is, and a convincing argument that the architecture is the right one to satisfy the behavioral and quality attribute goals levied upon it.]
+> The sub-parts of this section provide a description of why the architecture is the way that it is, and a convincing argument that the architecture is the right one to satisfy the behavioral and quality attribute goals levied upon it.
 
 <br>
 
 ### Architectural Approaches
-[This section provides a rationale for the major design decisions embodied by the software architecture. It describes any design approaches applied to the software architecture, including the use of architectural styles or design patterns, when the scope of those approaches transcends any single architectural view. The section also provides a rationale for the selection of those approaches. It also describes any significant alternatives that were seriously considered and why they were ultimately rejected. The section describes any relevant COTS issues, including any associated trade studies.]
+> This section provides a rationale for the major design decisions embodied by the software architecture. It describes any design approaches applied to the software architecture, including the use of architectural styles or design patterns, when the scope of those approaches transcends any single architectural view. The section also provides a rationale for the selection of those approaches. It also describes any significant alternatives that were seriously considered and why they were ultimately rejected. The section describes any relevant COTS issues, including any associated trade studies.
 
 <br>
 
 ### Analysis Results
-[This section describes the results of any quantitative or qualitative analyses that have been performed that provide evidence that the software architecture is fit for purpose. If an Architecture Tradeoff Analysis Method evaluation has been performed, it is included in the analysis sections of its final report. This section refers to the results of any other relevant trade studies, quantitative modeling, or other analysis results.]
+> This section describes the results of any quantitative or qualitative analyses that have been performed that provide evidence that the software architecture is fit for purpose. If an Architecture Tradeoff Analysis Method evaluation has been performed, it is included in the analysis sections of its final report. This section refers to the results of any other relevant trade studies, quantitative modeling, or other analysis results.
 
 <br>
 
 ### Mapping Requirements to Architecture
-[This section describes the requirements (original or derived) addressed by the software architecture, with a short statement about where in the architecture each requirement is addressed.]
+> This section describes the requirements (original or derived) addressed by the software architecture, with a short statement about where in the architecture each requirement is addressed.
 
 <br><br>
 
 # Views
-Primary Presentation
-Is usually graphical
-Should include a key that explains the notation
-Shows elements and relations among them
-Shows the information you want to convey about the view first
-Should identify elements that are external to scope of the view
-If external entities are not clearly marked in the diagram, consider adding a context diagram
-Element Catalog
-Explains elements depicted in primary presentation and their properties
-Is usually a table with element name and textual description
-May contain interface documentation
-May contain behavior documentation
-Variability Guide
-Points where system can be parameterized or reconfigured. Examples:
-Number of instances in a pool
-Support for plug-ins or add-ons
-Support for different versions of OS, database server or runtime environment
-Maybe the view is a reference architecture
-Provide guidelines to instantiate it
-Other Information
-Description and rationale for important design decisions (including relevant rejected alternatives)
-Results of analysis, prototypes and experiments
-Context diagram
-Parent View
-If the current view is the refinement of another view, indicate which one
+> How a view is documented:
+> 1. Primary Presentation
+> Is usually graphical
+> Should include a key that explains the notation
+> Shows elements and relations among them
+> Shows the information you want to convey about the view first
+> Should identify elements that are external to scope of the view
+> If external entities are not clearly marked in the diagram, consider adding a context diagram
+> Element Catalog
+> Explains elements depicted in primary presentation and their properties
+> Is usually a table with element name and textual description
+> May contain interface documentation
+> May contain behavior documentation
+> Variability Guide
+> Points where system can be parameterized or reconfigured. Examples:
+> Number of instances in a pool
+> Support for plug-ins or add-ons
+> Support for different versions of OS, database server or runtime environment
+> Maybe the view is a reference architecture
+> Provide guidelines to instantiate it
+> Other Information
+> Description and rationale for important design decisions (including relevant rejected alternatives)
+> Results of analysis, prototypes and experiments
+> Context diagram
+> Parent View
+> If the current view is the refinement of another view, indicate which one
 
 <br><br>
 
