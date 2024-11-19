@@ -100,6 +100,8 @@
 <br>
 
 ## Allocation View
+![allocation drawio](https://github.com/user-attachments/assets/5d275cb3-e457-4be9-84d4-f845b27a4554)
+
 
 <br><br>
 
