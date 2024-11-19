@@ -142,12 +142,12 @@ Sets an appointment at the ER for patient's that are recommended a hospital visi
 <br>
 
 ### Variability Guide
-### Cancel appointment
+#### Cancel appointment
 Both patients and hospital staff have the ability to cancel the booking of an appointment.
 
 <br>
 
-### Not enough info for assessment
+#### Not enough info for assessment
 If sufficient info is not provided for an assessment, Mister Ed will alert the user and prompt them for additional symptoms.
 
 <br>
