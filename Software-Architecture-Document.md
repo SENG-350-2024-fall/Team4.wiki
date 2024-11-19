@@ -84,11 +84,11 @@ The SAD is organized into the following sections:
 > - Support for different versions of OS, database server or runtime environment
 > - Maybe the view is a reference architecture
 > - Provide guidelines to instantiate it
-> 4. Other Information
+> 4. Other Information (optional)
 > - Description and rationale for important design decisions (including relevant rejected alternatives)
 > - Results of analysis, prototypes and experiments
 > - Context diagram
-> 5. Parent View
+> 5. Parent View (optional)
 > - If the current view is the refinement of another view, indicate which one
 
 <br>
