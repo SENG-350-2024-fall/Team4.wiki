@@ -2,7 +2,7 @@
 ## Purpose and Scope of the SAD
 > This section explains the SAD's overall purpose and scope, the criteria for deciding which design decisions are architectural (and therefore documented in the SAD), and which design decisions are non-architectural (and therefore documented elsewhere).
 
-This wiki describes the architectural structure of the Mister Ed web application. The application has a frontend constructed in VUE JS, and a backend written in Python. This Software Architecture Document (SAD) was constructed based on [this](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template) template.
+This wiki describes the architectural structure of the Mister Ed web application. The application has a frontend constructed in VUE JS, and a backend written in Python, and was managed via source control through GitHub. This Software Architecture Document (SAD) was constructed based on [this](https://wiki.sei.cmu.edu/confluence/display/SAD/Software+Architecture+Documentation+Template) template. See [here](https://wiki.sei.cmu.edu/confluence/display/SAD/Sad+template+xml) for a description of the purpose of each section.
 
 <br>
 
