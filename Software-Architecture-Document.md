@@ -11,6 +11,8 @@ This Software Architecture Document (SAD) was constructed based on [this](https:
 
 ## How the SAD is Organized
 > This section provides a narrative description of the seven major sections of the SAD and the overall contents of each. Readers seeking specific information can use this section to help them locate it more quickly.
+The SAD is organized into the following sections:
+- [Documentation Roadmap and Overview](Documentation-Roadmap-and-Overview)
 
 <br><br>
 
