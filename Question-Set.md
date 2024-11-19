@@ -1,2 +1,3 @@
-1. Add items here
-2. etc.
+1. How are different user types and privileges handled? (criteria: should have some authentication for higher privilege levels)
+2. What plan do you have to ensure high uptime? (criteria: no single point of failure for the whole system should exist)
+3. More here...
