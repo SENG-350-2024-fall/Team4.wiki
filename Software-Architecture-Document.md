@@ -173,12 +173,32 @@ If sufficient info is not provided for an assessment, Mister Ed will alert the u
 ![allocation drawio](https://github.com/user-attachments/assets/5d275cb3-e457-4be9-84d4-f845b27a4554)
 
 ### Element Catalog
-#### Item 1
+#### Backend Server
 TODO: Description Here
 
 <br>
 
-#### Item 2
+#### Backend Code
+TODO: Description Here
+
+<br>
+
+#### JSON Database
+TODO: Description Here
+
+<br>
+
+#### Frontend Device
+TODO: Description Here
+
+<br>
+
+#### Browser Accessing Mister Ed
+TODO: Description Here
+
+<br>
+
+#### Web Interface
 TODO: Description Here
 
 <br>
