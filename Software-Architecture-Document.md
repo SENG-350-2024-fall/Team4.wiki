@@ -174,32 +174,32 @@ If sufficient info is not provided for an assessment, Mister Ed will alert the u
 
 ### Element Catalog
 #### Backend Server
-TODO: Description Here
+Machine running backend code, responsible for managing the internal database.
 
 <br>
 
 #### Backend Code
-TODO: Description Here
+Software running on the backend server, which receives requests from frontend software, performs queries, and responds with the appropriate data.
 
 <br>
 
 #### JSON Database
-TODO: Description Here
+JSON files containing user data and illness data. Queried by backend code.
 
 <br>
 
 #### Frontend Device
-TODO: Description Here
+Any machine used to access Mister Ed.
 
 <br>
 
 #### Browser Accessing Mister Ed
-TODO: Description Here
+Browser running on the frontend device, which will access Mister Ed via the web interface.
 
 <br>
 
 #### Web Interface
-TODO: Description Here
+User-facing portion of Mister Ed. Allows users to enter data, then sends requests to backend software, providing appropriate feedback to users.
 
 <br>
 
