@@ -172,6 +172,28 @@ If sufficient info is not provided for an assessment, Mister Ed will alert the u
 ## Allocation View
 ![allocation drawio](https://github.com/user-attachments/assets/5d275cb3-e457-4be9-84d4-f845b27a4554)
 
+### Element Catalog
+#### Item 1
+TODO: Description Here
+
+<br>
+
+#### Item 2
+TODO: Description Here
+
+<br>
+
+### Variability Guide
+#### Item 1
+TODO: Description Here
+
+<br>
+
+#### Item 2
+TODO: Description Here
+
+<br>
+
 
 <br><br>
 
