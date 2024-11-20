@@ -204,13 +204,13 @@ User-facing portion of Mister Ed. Allows users to enter data, then sends request
 <br>
 
 ### Variability Guide
-#### Item 1
-TODO: Description Here
+#### Database Failure
+If the primary database is inaccessible or corrupted, a copy of the database will be used instead. This should ensure that uptime is high.
 
 <br>
 
-#### Item 2
-TODO: Description Here
+#### Backend Outage
+If the backend server is not running, then the frontend will recognize this after a timeout, and provide an appropriate error message to users.
 
 <br>
 
