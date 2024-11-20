@@ -115,14 +115,10 @@ The main users of the Mister Ed system; the targets of the virtual triage.
 
 #### HospitalStaff
 Encompasses all hospital workers with access to the system for the purposes of managing appointments.
-
 <br>
-
 #### SystemAdmin
 Maintainers of the Mister Ed system with root access to databases, servers, and source code.
-
 <br>
-
 #### LoginPage
 It is neccessary for *all* users to sign in with valid credentials before accessing the web interface of Mister Ed.
 
