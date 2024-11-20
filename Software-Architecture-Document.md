@@ -25,6 +25,7 @@ The SAD is organized into the following sections:
 # Architecture Background
 ## Problem Background
 > The sub-parts of this section explain the constraints that provided the significant influence over the architecture.
+
 There are several restrictions that influenced the design of the Mister Ed architecture:
 * Patients and medical staff must have different privileges.
 * Medical staff must be able to access data that patients have explicitly provided while seeking medical attention, while maintaining security of user data.
