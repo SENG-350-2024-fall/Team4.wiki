@@ -31,6 +31,10 @@ The SAD is organized into the following sections:
 ### System Overview
 > This section describes the general function and purpose for the system or subsystem whose architecture is described in this SAD.
 
+The Mister Ed application is a web-based system providing health assessments and hospital bookings to users. The system can thus be broken into two parts:
+1. **Virtual Triage:** users will enter their symptoms and recieve a preliminary diagnosis.
+2. **Appointment booking:** users can book an appointment at a local ER.
+
 <br>
 
 ### Context
