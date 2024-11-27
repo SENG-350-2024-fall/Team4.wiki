@@ -151,9 +151,7 @@ While functional testing has not been performed, the UI design was well-received
 ## C&C View
 ### Primary Presentation
 ![Comp](https://github.com/user-attachments/assets/c96610ee-ba29-47d0-a4fb-1756461f537b)
-
 <br>
-
 ### Element Catalog
 #### Patient
 The main users of the Mister Ed system; the targets of the virtual triage.
@@ -198,7 +196,7 @@ If sufficient info is not provided for an assessment, Mister Ed will alert the u
 
 ## Allocation View
 ![allocation drawio](https://github.com/user-attachments/assets/5d275cb3-e457-4be9-84d4-f845b27a4554)
-
+<br>
 ### Element Catalog
 #### Backend Server
 Machine running backend code, responsible for managing the internal database.
