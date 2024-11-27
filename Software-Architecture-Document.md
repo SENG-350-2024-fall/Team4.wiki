@@ -45,6 +45,8 @@ The Mister Ed application is a web-based system providing health assessments and
 ### Context
 > This section describes the goals and major contextual factors for the software architecture. The section includes a description of the role software architecture plays in the life cycle, the relationship to system engineering results and artifacts, and any other relevant factors.
 
+The primary goal of this software architecture is to keep the system light and easy to maintain. Since Mister Ed is an emergency service, keeping its frontend and backend free of clutter is essential to ensuring maintainability and a high level of availability.
+
 <br>
 
 ### Driving Requirements
