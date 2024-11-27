@@ -64,7 +64,7 @@ The primary goal of this software architecture is to create a light, modular sys
 **Appointments**
 - Users should be able to view the details of their appointments at any time
 - Hospital staff should be able to book, cancel, and reschedule appointments
-- Appointments should be listed basesd on priority (higher severity = higher priority)
+- Appointments should be listed based on priority (higher severity = higher priority)
 
 <br>
 
@@ -76,7 +76,7 @@ The primary goal of this software architecture is to create a light, modular sys
 ### Architectural Approaches
 > This section provides a rationale for the major design decisions embodied by the software architecture. It describes any design approaches applied to the software architecture, including the use of architectural styles or design patterns, when the scope of those approaches transcends any single architectural view. The section also provides a rationale for the selection of those approaches. It also describes any significant alternatives that were seriously considered and why they were ultimately rejected. The section describes any relevant COTS issues, including any associated trade studies.
 
-The design necessitated providing different user types with different roles, with the medical roles being able to access information from the patient roles while not compromising personal information. This strongly favoured a design built around a central backend database, which allows each user type access to information they are authorized, and a frontend responsible for displaying said information. Given high uptime can be critical in medical applications, the design should also seek to be as reliable as possible. This led to the decision of having a backup database in case of data corruption. Medical decisions also need quick responses, but should always be made under the decision of human experts, in order to maximize patient health outcomes. This led to the design of the virtual triage system, which aims to provide an initial priority assessment based on user reports, lightening the burden on medical workers while not interfering with or overriding their decisions.
+The design necessitated providing different user types with different roles, with the medical roles being able to access information from the patient roles while not compromising personal information. This strongly favoured a design built around a central backend database, which allows each user type access to information they are authorized, and a frontend responsible for displaying said information. Given high uptime can be critical in medical applications, the design should also seek to be as reliable as possible. This led to the decision of having a backup database in case of data corruption. Medical decisions also need quick responses, but should always be made under the decision of human experts, in order to maximize patient health outcomes. This led to the design of the virtual triage system, which aims to provide an initial priority assessment based on user reports, lightening the burden on medical workers and shifting focus to more urgent cases while not interfering with or overriding the decisions of medical professionals.
 
 <br>
 
@@ -89,6 +89,28 @@ While functional testing has not been performed, the UI design was well-received
 
 ### Mapping Requirements to Architecture
 > This section describes the requirements (original or derived) addressed by the software architecture, with a short statement about where in the architecture each requirement is addressed.
+
+**Symptoms and severity**
+- Users should be prompted for the serverity of their situation before describing their symptoms
+        - Addressed in the design of the frontend software interface
+- A relatively large field should be provided for symptom descriptions
+        - Addressed in the design of the frontend software interface
+
+**Diagnosis**
+- Diagnoses provided by Mister Ed should include (but not be limited by) the symptoms provided by the user
+        - Addressed via virtual triage system, allowing initial tentative diagnosis from Mister Ed, and then follow-up from medical staff
+- Diagnoses should be relatively fast to produce
+        - Addressed via virtual triage system allowing speedy initial diagnosis, followed by review from medical professionals
+- If a diagnosis cannot be made, Mister Ed should prompt the user for additional info
+        - Addressed in the design of the frontend software interface
+
+**Appointments**
+- Users should be able to view the details of their appointments at any time
+        - Addressed in the design of the frontend software interface
+- Hospital staff should be able to book, cancel, and reschedule appointments
+        - Addressed in frontend interface design, and in maintaining separate user privilege levels for staff and patients
+- Appointments should be listed based on priority (higher severity = higher priority)
+        - Addressed in frontend interface design and virtual triage prioritization system
 
 <br><br>
 
