@@ -172,33 +172,23 @@ If sufficient info is not provided for an assessment, Mister Ed will alert the u
 
 ## Allocation View
 ![allocation drawio](https://github.com/user-attachments/assets/5d275cb3-e457-4be9-84d4-f845b27a4554)
-
+<br>
 ### Element Catalog
 #### Backend Server
 Machine running backend code, responsible for managing the internal database.
-
 <br>
-
 #### Backend Code
 Software running on the backend server, which receives requests from frontend software, performs queries, and responds with the appropriate data.
-
 <br>
-
 #### JSON Database
 JSON files containing user data and illness data. Queried by backend code.
-
 <br>
-
 #### Frontend Device
 Any machine used to access Mister Ed.
-
 <br>
-
 #### Browser Accessing Mister Ed
 Browser running on the frontend device, which will access Mister Ed via the web interface.
-
 <br>
-
 #### Web Interface
 User-facing portion of Mister Ed. Allows users to enter data, then sends requests to backend software, providing appropriate feedback to users.
 
@@ -207,14 +197,9 @@ User-facing portion of Mister Ed. Allows users to enter data, then sends request
 ### Variability Guide
 #### Database Failure
 If the primary database is inaccessible or corrupted, a copy of the database will be used instead. This should ensure that uptime is high.
-
 <br>
-
 #### Backend Outage
 If the backend server is not running, then the frontend will recognize this after a timeout, and provide an appropriate error message to users.
-
-<br>
-
 
 <br><br>
 
