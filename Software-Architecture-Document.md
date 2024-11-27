@@ -52,6 +52,19 @@ The primary goal of this software architecture is to keep the system light and e
 ### Driving Requirements
 > This section lists the functional requirements quality attributes and design constraints. It may point to a separate requirements document.
 
+**Symptoms and severity**
+- Users should be prompted for the severity of their situation before entering symptoms
+- Users should be able to enter a decently long description of their symptoms
+
+**Diagnosis**
+- Diagnoses provided by Mister Ed should include (but not be limited to) the symptoms provided by the user
+- If a diagnosis could not be provided, Mister Ed should ask the user for additional information
+
+**Appointments**
+- Users should be able to view their appointment details at any time
+- Hospital staff should be able to book, cancel, and reschedule appointments
+- Appointments should be booked based on priority (severity of situation)
+
 <br>
 
 ## Solution Background
