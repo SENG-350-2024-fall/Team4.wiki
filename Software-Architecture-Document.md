@@ -65,6 +65,11 @@ The primary goal of this software architecture is to keep the system light and e
 - Hospital staff should be able to book, cancel, and reschedule appointments
 - Appointments should be booked based on priority (severity of situation)
 
+**User accounts**
+- Accounts should store a users name, contact info, and insurance number
+- Accounts may have all of the same info *except* for insurance number (must be unique)
+- Hospital staff should have an employee ID
+
 <br>
 
 ## Solution Background
