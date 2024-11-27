@@ -45,30 +45,10 @@ The Mister Ed application is a web-based system providing health assessments and
 ### Context
 > This section describes the goals and major contextual factors for the software architecture. The section includes a description of the role software architecture plays in the life cycle, the relationship to system engineering results and artifacts, and any other relevant factors.
 
-The primary goal of this software architecture is to keep the system light and easy to maintain. Since Mister Ed is an emergency service, keeping its frontend and backend free of clutter is essential to ensuring maintainability and a high level of availability.
-
 <br>
 
 ### Driving Requirements
 > This section lists the functional requirements quality attributes and design constraints. It may point to a separate requirements document.
-
-**Symptoms and severity**
-- Users should be prompted for the severity of their situation before entering symptoms
-- Users should be able to enter a decently long description of their symptoms
-
-**Diagnosis**
-- Diagnoses provided by Mister Ed should include (but not be limited to) the symptoms provided by the user
-- If a diagnosis could not be provided, Mister Ed should ask the user for additional information
-
-**Appointments**
-- Users should be able to view their appointment details at any time
-- Hospital staff should be able to book, cancel, and reschedule appointments
-- Appointments should be booked based on priority (severity of situation)
-
-**User accounts**
-- Accounts should store a users name, contact info, and insurance number
-- Accounts may have all of the same info *except* for insurance number (must be unique)
-- Hospital staff should have an employee ID
 
 <br>
 
@@ -79,6 +59,8 @@ The primary goal of this software architecture is to keep the system light and e
 
 ### Architectural Approaches
 > This section provides a rationale for the major design decisions embodied by the software architecture. It describes any design approaches applied to the software architecture, including the use of architectural styles or design patterns, when the scope of those approaches transcends any single architectural view. The section also provides a rationale for the selection of those approaches. It also describes any significant alternatives that were seriously considered and why they were ultimately rejected. The section describes any relevant COTS issues, including any associated trade studies.
+
+The design necessitated providing different user types with different roles, with the medical roles being able to access information from the patient roles while not compromising personal information. This strongly favoured a design built around a central backend database, which allows each user type access to information they are authorized, and a frontend responsible for displaying said information. Given high uptime can be critical in medical applications, the design should also seek to be as reliable as possible. This led to the decision of having a backup database in case of data corruption. Medical decisions also need quick responses, but should always be made under the decision of human experts, in order to maximize patient health outcomes. This led to the design of the virtual triage system, which aims to provide an initial priority assessment based on user reports, lightening the burden on medical workers while not interfering with or overriding their decisions.
 
 <br>
 
