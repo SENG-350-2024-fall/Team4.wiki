@@ -45,10 +45,26 @@ The Mister Ed application is a web-based system providing health assessments and
 ### Context
 > This section describes the goals and major contextual factors for the software architecture. The section includes a description of the role software architecture plays in the life cycle, the relationship to system engineering results and artifacts, and any other relevant factors.
 
+The primary goal of this software architecture is to create a light, modular system that is easy to maintain. Since Mister Ed is an emergency service, ensuring a high level of availability is important, and part of providing a high up-time is limiting clutter in the front and back end.
+
 <br>
 
 ### Driving Requirements
 > This section lists the functional requirements quality attributes and design constraints. It may point to a separate requirements document.
+
+**Symptoms and severity**
+- Users should be prompted for the serverity of their situation before describing their symptoms
+- A relatively large field should be provided for symptom descriptions
+
+**Diagnosis**
+- Diagnoses provided by Mister Ed should include (but not be limited by) the symptoms provided by the user
+- Diagnoses should be relatively fast to produce
+- If a diagnosis cannot be made, Mister Ed should prompt the user for additional info
+
+**Appointments**
+- Users should be able to view the details of their appointments at any time
+- Hospital staff should be able to book, cancel, and reschedule appointments
+- Appointments should be listed basesd on priority (higher severity = higher priority)
 
 <br>
 
