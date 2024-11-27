@@ -127,9 +127,7 @@ The design necessitated providing different user types with different roles, wit
 ## C&C View
 ### Primary Presentation
 ![Comp](https://github.com/user-attachments/assets/c96610ee-ba29-47d0-a4fb-1756461f537b)
-
 <br>
-
 ### Element Catalog
 #### Patient
 The main users of the Mister Ed system; the targets of the virtual triage.
