@@ -1,6 +1,5 @@
 ## Review 1
 ### Step 1: Purpose of Review
-
 To establish whether the Software Architecture Document is fit for the purpose of describing the Mister Ed system in a thorough level of detail.
 
 <br>
