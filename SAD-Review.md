@@ -28,11 +28,11 @@ Since all questions were answered correctly and within the allotted time, we kno
 
 ## Review 2
 ### Step 1: Purpose of Review
-
+To establish whether the Software Architecture Document is fit for the purpose of describing the Mister Ed system in a thorough level of detail.
 <br>
 
 ### Step 2: Subject of Review
-
+The subjects of this review are all of the complete sections of the SAD, since there are still some that remain empty. It will also cover the current working implementation of the Mister Ed system.
 <br>
 
 ### Step 3: Question Set
@@ -43,11 +43,12 @@ Since all questions were answered correctly and within the allotted time, we kno
 5. What groups do you have informing your design decisions? (criteria: should have a plan for receiving medical staff and patient feedback, and integrating that into the design)
 
 ### Step 4: Details of Review
-
+The review is to be conducted within a 50 minute time slot, with both groups being given the other's question set and given ~20 minutes to answer them. The remainder of the time is then to be used to demonstrate the applications of each group.
 <br>
 
 ### Step 5: Perform Review
-
+During the performance of the review, both groups successfully answered every question posed. The demonstrations were executed well, and provided valuable insight into the working framework of each project.
 <br>
 
 ### Step 6: Review Results
+Since all questions were answered correctly and within the allotted time, we know our document is fit for its intended purpose. Positive feedback regarding our demonstration tells us that we are doing a good job fitting the implementation to the requirements established in the SAD.
