@@ -24,7 +24,7 @@ During the performance of the review, both groups successfully answered every qu
 
 ### Step 6: Review Results
 Since all questions were answered correctly and within the allotted time, we know our document is fit for its intended purpose.
-<br><br>
+<br><br><br>
 
 ## Review 2
 ### Step 1: Purpose of Review
