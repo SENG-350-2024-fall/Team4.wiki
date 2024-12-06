@@ -14,7 +14,7 @@
 3. How do you intend to store user data? (criteria: user-submitted data must be accessible to service providers in a great enough capacity to provide medical care, and should not have a single point of failure that could result in data loss)
 4. What mechanism do you have for medical personnel to review cases? (criteria: medical decisions must be subject to human decision and expertise, and not just performed automatically)
 5. What groups do you have informing your design decisions? (criteria: should have a plan for receiving medical staff and patient feedback, and integrating that into the design)
-
+<br><br>
 ### Step 4: Details of Review
 
 
