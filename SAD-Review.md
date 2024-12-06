@@ -7,7 +7,7 @@ To establish whether the Software Architecture Document is fit for the purpose o
 
 ### Step 2: Subject of Review
 
-
+The subjects of this review are all of the complete sections of the SAD, since there are still some that remain empty.
 
 <br>
 
@@ -23,19 +23,19 @@ To establish whether the Software Architecture Document is fit for the purpose o
 
 ### Step 4: Details of Review
 
-
+The review is to be conducted within a 50 minute time slot, with both groups being given the other's question set and given ~35 minutes to answer them. The remainder of the time is then to be used a question period, should any additional inquiries exist.
 
 <br>
 
 ### Step 5: Perform Review
 
-
+During the performance of the review, both groups successfully answered every question posed.
 
 <br>
 
 ### Step 6: Review Results
 
-
+Since all questions were answered correctly and within the allotted time, we know our document is fit for its intended purpose.
 
 <br><br>
 
