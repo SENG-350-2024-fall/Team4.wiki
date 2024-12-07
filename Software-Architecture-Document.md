@@ -248,6 +248,12 @@ If the backend server is not running, then the frontend will recognize this afte
 # Mapping Between Views
 > Each of the views specified in Views provides a different perspective and design handle on a system, and each is valid and useful in its own right. Although the views give different system perspectives, they are not independent. Elements of one view will be related to elements of other views, and we need to reason about these relations. For example, a module in a decomposition view may be manifested as one, part of one, or several components in one of the component-and-connector views, reflecting its runtime alter-ego. In general, mappings between views are many to many. This section describes the relations that exist among the view. As required by ANSI/IEEE 1471-2000, it also describes any known inconsistencies among the views.
 
+The module view focuses on the internal components of the frontend software. All the modules contained in the view map onto the web interface shown in the allocation view, while the database interface serves as a means of communication with the backend server found in the allocation view.
+
+Similarly, the C&C view maps onto the allocation view in that all components apart from the databases are parts of the frontend software, and the databases are parts of the backend server. There is, however, a discrepancy in terminology, where "web interface" refers to solely the user interface in the C&C view, whereas in the allocation view "web interface" refers to the entire frontend application running in a browser.
+
+The C&C view and module view both focus on interactions between the different system components, but from different perspectives. The module view focuses on how different high-level actions interact. For instance, the various user groups are able to interact with the other functions of the system, such as the virtual triage. The C&C view on the other hand focuses on how the low-level components interact. For instance, a patient can input their data into the virtual triage system by first inputting their user credentials, being verified by the login page, and then inputting their symptoms for processing in the virtual triage.
+
 <br><br>
 
 # Referenced Materials
