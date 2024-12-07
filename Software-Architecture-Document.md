@@ -146,47 +146,23 @@ While functional testing has not been performed, the UI design was well-received
 
 ## Module View
 ### Primary Presentation
-![Module View](https://github.com/user-attachments/assets/9ca3c232-33e5-4d03-83ae-5b0f3a57d919)
-
+![ModuleView drawio](https://github.com/user-attachments/assets/b4f3ef76-9365-4820-882d-508ecbaabe05)
 ### Element Catalog
-#### Patient
-The main users of the Mister Ed system; the targets of the virtual triage.
+#### Appointment Services
+For booking, viewing, tracking triage results, history, and updating. 
 <br>
-#### HospitalStaff
-Encompasses all hospital workers with access to the system for the purposes of managing appointments.
+#### Domain
+Encompasses patients, employees and appointments. 
 <br>
-#### SystemAdmin
-Maintainers of the Mister Ed system with root access to databases, servers, and source code.
+#### User Registration and accounts
+Handles user registration, login, logout, as well profile editing logic. 
 <br>
-#### LoginPage
-It is neccessary for *all* users to sign in with valid credentials before accessing the web interface of Mister Ed.
+#### Triage services
+Handles triage result viewing, adjusting patients and resetting triages. 
 <br>
-#### UserDB
+#### Database interface
 JSON file acting as a database with user info (name, username, password, email, phone number, etc.).
 <br>
-#### HomePage
-Main page of the Mister Ed web interface. Includes ability to navigate between components (virtual triage, appointment booking, settings, user profile, etc.).
-<br>
-#### Web Interface
-Web-side interface of Mister Ed to be displayed to users. Allows for navigation of pages and user input.
-<br>
-#### VirtualTriage
-Assessment page for users to enter symptoms and severity, and recieve a diagnosis from Mister Ed based on matching symptoms in the IllnessDB. Will tell user if a hospital visit is recommended or not.
-<br>
-#### IllnessDB
-JSON file acting as a database to store various illnesses and their associated systems. Used by the VirtualTriage to assess a patient's condition.
-<br>
-#### Appointment
-Sets an appointment at the ER for patient's that are recommended a hospital visit by the VirtualTriage. Appointments must be confirmed by hospital staff at the relevant ER before the booking is confirmed for the patient.
-
-<br>
-
-### Variability Guide
-#### Cancel appointment
-Both patients and hospital staff have the ability to cancel the booking of an appointment.
-<br>
-#### Not enough info for assessment
-If sufficient info is not provided for an assessment, Mister Ed will alert the user and prompt them for additional symptoms.
 
 <br>
 
@@ -271,10 +247,6 @@ If the backend server is not running, then the frontend will recognize this afte
 
 # Mapping Between Views
 > Each of the views specified in Views provides a different perspective and design handle on a system, and each is valid and useful in its own right. Although the views give different system perspectives, they are not independent. Elements of one view will be related to elements of other views, and we need to reason about these relations. For example, a module in a decomposition view may be manifested as one, part of one, or several components in one of the component-and-connector views, reflecting its runtime alter-ego. In general, mappings between views are many to many. This section describes the relations that exist among the view. As required by ANSI/IEEE 1471-2000, it also describes any known inconsistencies among the views.
-
-The module view focuses on the internal components of the frontend software. All the modules contained in the view map onto the web interface shown in the allocation view, while the database interface serves as a means of communication with the backend server found in the allocation view.
-
-Similarly, the C&C view maps onto the allocation view in that all components apart from the databases are parts of the frontend software, and the databases are parts of the backend server. There is, however, a discrepancy in terminology, where "web interface" refers to solely the user interface in the C&C view, whereas in the allocation view "web interface" refers to the entire frontend application running in a browser.
 
 <br><br>
 
