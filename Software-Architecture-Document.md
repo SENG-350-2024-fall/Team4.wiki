@@ -146,8 +146,7 @@ While functional testing has not been performed, the UI design was well-received
 
 ## Module View
 ### Primary Presentation
-![image](https://github.com/user-attachments/assets/e003e8f3-26de-4da4-a2d9-a6d69fa9abbe)
-<br>
+![comp](https://github.com/user-attachments/assets/59edf952-89fe-4ef1-838e-17d57eb2531c)<br>
 ### Element Catalog
 #### Patient
 The main users of the Mister Ed system; the targets of the virtual triage.
