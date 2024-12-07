@@ -145,6 +145,48 @@ While functional testing has not been performed, the UI design was well-received
 <br>
 
 ## Module View
+### Primary Presentation
+![image](https://github.com/user-attachments/assets/e003e8f3-26de-4da4-a2d9-a6d69fa9abbe)
+<br>
+### Element Catalog
+#### Patient
+The main users of the Mister Ed system; the targets of the virtual triage.
+<br>
+#### HospitalStaff
+Encompasses all hospital workers with access to the system for the purposes of managing appointments.
+<br>
+#### SystemAdmin
+Maintainers of the Mister Ed system with root access to databases, servers, and source code.
+<br>
+#### LoginPage
+It is neccessary for *all* users to sign in with valid credentials before accessing the web interface of Mister Ed.
+<br>
+#### UserDB
+JSON file acting as a database with user info (name, username, password, email, phone number, etc.).
+<br>
+#### HomePage
+Main page of the Mister Ed web interface. Includes ability to navigate between components (virtual triage, appointment booking, settings, user profile, etc.).
+<br>
+#### Web Interface
+Web-side interface of Mister Ed to be displayed to users. Allows for navigation of pages and user input.
+<br>
+#### VirtualTriage
+Assessment page for users to enter symptoms and severity, and recieve a diagnosis from Mister Ed based on matching symptoms in the IllnessDB. Will tell user if a hospital visit is recommended or not.
+<br>
+#### IllnessDB
+JSON file acting as a database to store various illnesses and their associated systems. Used by the VirtualTriage to assess a patient's condition.
+<br>
+#### Appointment
+Sets an appointment at the ER for patient's that are recommended a hospital visit by the VirtualTriage. Appointments must be confirmed by hospital staff at the relevant ER before the booking is confirmed for the patient.
+
+<br>
+
+### Variability Guide
+#### Cancel appointment
+Both patients and hospital staff have the ability to cancel the booking of an appointment.
+<br>
+#### Not enough info for assessment
+If sufficient info is not provided for an assessment, Mister Ed will alert the user and prompt them for additional symptoms.
 
 <br>
 
